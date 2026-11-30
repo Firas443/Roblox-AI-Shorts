@@ -22,9 +22,12 @@ An NVIDIA GPU renders fastest; any GPU or a CPU also works, more slowly. About 4
 ## 2. Clone
 
 ```bash
-git clone https://github.com/ezpeezee/beta-version-blox-studio
-cd beta-version-blox-studio
+git clone https://github.com/Firas443/Roblox-AI-Shorts
+cd Roblox-AI-Shorts
 ```
+
+(Original kit: `https://github.com/ezpeezee/beta-version-blox-studio`. Use Python 3.12 for the venv below; 3.14 can't run
+the voice.)
 
 ## 3. Python packages (voice included)
 
@@ -52,7 +55,12 @@ If `blender` isn't on PATH, write `kit/config.json`:
 
 ## 5. Install the skill
 
-Copy `skill/` to `%USERPROFILE%\.claude\skills\beta-version-blox-studio\`.
+Copy `skill/SKILL.md` to `%USERPROFILE%\.claude\skills\beta-version-blox-studio\SKILL.md`.
+
+**Your Claude preferences (voice, length, pacing, no branding, ask before building assets, fast turnaround)** are in
+`skill/memory/`. Open Claude Code in the folder you'll work from, then ask it: *"copy the files in
+Roblox-AI-Shorts/skill/memory into your memory folder for this project"*. Claude keeps memory per working folder
+(`%USERPROFILE%\.claude\projects\<folder>\memory\`), so it puts them in the right place for you.
 
 ## 6. Run the test
 
