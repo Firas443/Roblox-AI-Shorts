@@ -1,0 +1,10 @@
+_dev/
+.venv/
+__pycache__/
+kit/config.json
+kit/projects/*/*
+!kit/projects/*/shots.py
+*.blend
+*.blend1
+!kit/projects/*/timed.json
+!kit/music/*/.gitkeep

@@ -1,0 +1,1508 @@
+{
+ "gamer_kid": {
+  "role": "kid, gamer, main character",
+  "skin": [
+   0.961,
+   0.8,
+   0.62
+  ],
+  "hair": "messy",
+  "hair_color": [
+   0.416,
+   0.247,
+   0.118
+  ],
+  "shirt": [
+   0.184,
+   0.435,
+   0.847
+  ],
+  "pants": [
+   0.165,
+   0.165,
+   0.2
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.82,
+  "extras": [
+   "hoodie"
+  ],
+  "hat": "headphones"
+ },
+ "sporty_kid": {
+  "role": "kid, athlete",
+  "skin": [
+   0.627,
+   0.416,
+   0.259
+  ],
+  "hair": "buzz",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.91,
+   0.29,
+   0.227
+  ],
+  "pants": [
+   0.118,
+   0.165,
+   0.333
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.82,
+  "extras": [
+   "shorts",
+   "stripes"
+  ],
+  "stripe_color": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "nerd_kid": {
+  "role": "kid, smart, quiet",
+  "skin": [
+   0.969,
+   0.863,
+   0.769
+  ],
+  "hair": "short",
+  "hair_color": [
+   0.784,
+   0.384,
+   0.165
+  ],
+  "shirt": [
+   0.478,
+   0.722,
+   0.353
+  ],
+  "pants": [
+   0.29,
+   0.235,
+   0.173
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.78,
+  "extras": [
+   "glasses",
+   "collar"
+  ]
+ },
+ "sunny_girl": {
+  "role": "kid, cheerful friend",
+  "skin": [
+   0.886,
+   0.694,
+   0.514
+  ],
+  "hair": "pigtails",
+  "hair_color": [
+   0.851,
+   0.69,
+   0.29
+  ],
+  "shirt": [
+   1.0,
+   0.702,
+   0.812
+  ],
+  "pants": [
+   0.416,
+   0.353,
+   0.804
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.76,
+  "cap_color": [
+   1.0,
+   0.353,
+   0.541
+  ],
+  "extras": [
+   "skirt"
+  ],
+  "skirt_color": [
+   0.416,
+   0.353,
+   0.804
+  ]
+ },
+ "quiet_girl": {
+  "role": "kid, shy, sad",
+  "skin": [
+   0.788,
+   0.584,
+   0.373
+  ],
+  "hair": "bob",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.561,
+   0.651,
+   0.769
+  ],
+  "pants": [
+   0.227,
+   0.227,
+   0.282
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.78,
+  "extras": [
+   "cardigan"
+  ]
+ },
+ "bully_kid": {
+  "role": "kid, bully",
+  "skin": [
+   0.961,
+   0.8,
+   0.62
+  ],
+  "hair": "mohawk",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.165,
+   0.165,
+   0.18
+  ],
+  "pants": [
+   0.235,
+   0.29,
+   0.416
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.92,
+  "extras": [
+   "jacket"
+  ],
+  "jacket_color": [
+   0.227,
+   0.165,
+   0.133
+  ],
+  "build": "wide"
+ },
+ "rich_kid": {
+  "role": "kid, spoiled, rich",
+  "skin": [
+   0.969,
+   0.863,
+   0.769
+  ],
+  "hair": "short",
+  "hair_color": [
+   0.851,
+   0.69,
+   0.29
+  ],
+  "shirt": [
+   0.957,
+   0.941,
+   0.902
+  ],
+  "pants": [
+   0.165,
+   0.227,
+   0.353
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.82,
+  "extras": [
+   "collar",
+   "tie",
+   "sunglasses"
+  ],
+  "tie_color": [
+   0.784,
+   0.635,
+   0.227
+  ]
+ },
+ "skater_kid": {
+  "role": "kid, skater, cool",
+  "skin": [
+   0.431,
+   0.267,
+   0.161
+  ],
+  "hair": "cap",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.949,
+   0.757,
+   0.18
+  ],
+  "pants": [
+   0.227,
+   0.227,
+   0.227
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.82,
+  "cap_color": [
+   0.118,
+   0.118,
+   0.141
+  ],
+  "extras": [
+   "shorts"
+  ]
+ },
+ "artist_girl": {
+  "role": "kid, creative",
+  "skin": [
+   0.627,
+   0.416,
+   0.259
+  ],
+  "hair": "braids",
+  "hair_color": [
+   0.227,
+   0.141,
+   0.078
+  ],
+  "shirt": [
+   1.0,
+   0.541,
+   0.227
+  ],
+  "pants": [
+   0.165,
+   0.353,
+   0.541
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.78,
+  "hat": "bow",
+  "hat_color": [
+   1.0,
+   0.816,
+   0.165
+  ],
+  "extras": []
+ },
+ "twin_a": {
+  "role": "kid, twin (pair with twin_b)",
+  "skin": [
+   0.961,
+   0.8,
+   0.62
+  ],
+  "hair": "spiky",
+  "hair_color": [
+   0.416,
+   0.247,
+   0.118
+  ],
+  "shirt": [
+   0.227,
+   0.69,
+   0.784
+  ],
+  "pants": [
+   0.133,
+   0.133,
+   0.173
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.82,
+  "extras": []
+ },
+ "twin_b": {
+  "role": "kid, twin (pair with twin_a)",
+  "skin": [
+   0.961,
+   0.8,
+   0.62
+  ],
+  "hair": "spiky",
+  "hair_color": [
+   0.416,
+   0.247,
+   0.118
+  ],
+  "shirt": [
+   0.784,
+   0.227,
+   0.541
+  ],
+  "pants": [
+   0.133,
+   0.133,
+   0.173
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.82,
+  "extras": []
+ },
+ "new_kid": {
+  "role": "kid, newcomer, outsider",
+  "skin": [
+   0.29,
+   0.176,
+   0.106
+  ],
+  "hair": "afro",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.353,
+   0.784,
+   0.541
+  ],
+  "pants": [
+   0.165,
+   0.165,
+   0.165
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.82,
+  "extras": []
+ },
+ "little_sis": {
+  "role": "small child, little sister",
+  "skin": [
+   0.886,
+   0.694,
+   0.514
+  ],
+  "hair": "ponytail",
+  "hair_color": [
+   0.541,
+   0.227,
+   0.11
+  ],
+  "shirt": [
+   1.0,
+   0.604,
+   0.784
+  ],
+  "pants": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.64,
+  "extras": [
+   "dress"
+  ]
+ },
+ "little_bro": {
+  "role": "small child, little brother",
+  "skin": [
+   0.627,
+   0.416,
+   0.259
+  ],
+  "hair": "curly",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   1.0,
+   0.816,
+   0.165
+  ],
+  "pants": [
+   0.227,
+   0.416,
+   0.847
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.62,
+  "extras": [
+   "shorts"
+  ]
+ },
+ "baby": {
+  "role": "baby / toddler",
+  "skin": [
+   0.961,
+   0.8,
+   0.62
+  ],
+  "hair": "bald",
+  "hair_color": [
+   0.851,
+   0.69,
+   0.29
+  ],
+  "shirt": [
+   0.749,
+   0.91,
+   1.0
+  ],
+  "pants": [
+   0.749,
+   0.91,
+   1.0
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.48,
+  "extras": []
+ },
+ "ghost_kid": {
+  "role": "pale mysterious kid",
+  "skin": [
+   0.969,
+   0.863,
+   0.769
+  ],
+  "hair": "long",
+  "hair_color": [
+   0.925,
+   0.925,
+   0.925
+  ],
+  "shirt": [
+   0.91,
+   0.91,
+   0.941
+  ],
+  "pants": [
+   0.784,
+   0.784,
+   0.847
+  ],
+  "shoes": [
+   0.784,
+   0.784,
+   0.847
+  ],
+  "height": 0.8,
+  "extras": []
+ },
+ "teen_girl": {
+  "role": "teen, popular",
+  "skin": [
+   0.961,
+   0.8,
+   0.62
+  ],
+  "hair": "long",
+  "hair_color": [
+   0.851,
+   0.69,
+   0.29
+  ],
+  "shirt": [
+   1.0,
+   0.416,
+   0.659
+  ],
+  "pants": [
+   0.165,
+   0.165,
+   0.227
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.92,
+  "extras": [
+   "belt"
+  ]
+ },
+ "teen_boy": {
+  "role": "teen, older brother",
+  "skin": [
+   0.788,
+   0.584,
+   0.373
+  ],
+  "hair": "short",
+  "hair_color": [
+   0.227,
+   0.141,
+   0.078
+  ],
+  "shirt": [
+   0.227,
+   0.227,
+   0.282
+  ],
+  "pants": [
+   0.29,
+   0.416,
+   0.541
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.94,
+  "extras": [
+   "hoodie"
+  ]
+ },
+ "punk_teen": {
+  "role": "teen, rebel",
+  "skin": [
+   0.969,
+   0.863,
+   0.769
+  ],
+  "hair": "mohawk",
+  "hair_color": [
+   0.941,
+   0.478,
+   0.69
+  ],
+  "shirt": [
+   0.118,
+   0.118,
+   0.141
+  ],
+  "pants": [
+   0.118,
+   0.118,
+   0.141
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.93,
+  "extras": [
+   "jacket",
+   "belt"
+  ],
+  "jacket_color": [
+   0.165,
+   0.165,
+   0.165
+  ]
+ },
+ "band_teen": {
+  "role": "teen, musician",
+  "skin": [
+   0.431,
+   0.267,
+   0.161
+  ],
+  "hair": "braids",
+  "hair_color": [
+   0.541,
+   0.29,
+   0.847
+  ],
+  "shirt": [
+   0.478,
+   0.227,
+   0.847
+  ],
+  "pants": [
+   0.133,
+   0.133,
+   0.165
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.92,
+  "hat": "headphones",
+  "hat_color": [
+   1.0,
+   0.227,
+   0.416
+  ],
+  "extras": []
+ },
+ "mom": {
+  "role": "mother",
+  "skin": [
+   0.961,
+   0.8,
+   0.62
+  ],
+  "hair": "long",
+  "hair_color": [
+   0.416,
+   0.247,
+   0.118
+  ],
+  "shirt": [
+   0.847,
+   0.416,
+   0.541
+  ],
+  "pants": [
+   0.227,
+   0.204,
+   0.282
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.97,
+  "extras": []
+ },
+ "mom_b": {
+  "role": "mother (other look)",
+  "skin": [
+   0.627,
+   0.416,
+   0.259
+  ],
+  "hair": "bun",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.227,
+   0.69,
+   0.541
+  ],
+  "pants": [
+   0.165,
+   0.165,
+   0.188
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.97,
+  "extras": [
+   "cardigan"
+  ]
+ },
+ "dad": {
+  "role": "father",
+  "skin": [
+   0.961,
+   0.8,
+   0.62
+  ],
+  "hair": "short",
+  "hair_color": [
+   0.227,
+   0.141,
+   0.078
+  ],
+  "shirt": [
+   0.227,
+   0.392,
+   0.722
+  ],
+  "pants": [
+   0.165,
+   0.165,
+   0.18
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 1.05,
+  "extras": [
+   "collar",
+   "beard"
+  ]
+ },
+ "dad_b": {
+  "role": "father (other look)",
+  "skin": [
+   0.431,
+   0.267,
+   0.161
+  ],
+  "hair": "buzz",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.91,
+   0.886,
+   0.839
+  ],
+  "pants": [
+   0.29,
+   0.251,
+   0.22
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 1.06,
+  "extras": [
+   "mustache",
+   "belt"
+  ],
+  "build": "wide"
+ },
+ "teacher": {
+  "role": "teacher",
+  "skin": [
+   0.886,
+   0.694,
+   0.514
+  ],
+  "hair": "bun",
+  "hair_color": [
+   0.541,
+   0.227,
+   0.11
+  ],
+  "shirt": [
+   0.353,
+   0.541,
+   0.353
+  ],
+  "pants": [
+   0.227,
+   0.227,
+   0.251
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.98,
+  "extras": [
+   "glasses",
+   "cardigan"
+  ]
+ },
+ "principal": {
+  "role": "school principal, strict",
+  "skin": [
+   0.969,
+   0.863,
+   0.769
+  ],
+  "hair": "grey_old",
+  "hair_color": [
+   0.722,
+   0.722,
+   0.737
+  ],
+  "shirt": [
+   0.165,
+   0.165,
+   0.227
+  ],
+  "pants": [
+   0.165,
+   0.165,
+   0.227
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 1.04,
+  "extras": [
+   "collar",
+   "tie",
+   "glasses"
+  ],
+  "tie_color": [
+   0.659,
+   0.165,
+   0.165
+  ]
+ },
+ "coach": {
+  "role": "sports coach",
+  "skin": [
+   0.627,
+   0.416,
+   0.259
+  ],
+  "hair": "cap",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.91,
+   0.29,
+   0.227
+  ],
+  "pants": [
+   0.118,
+   0.118,
+   0.141
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 1.05,
+  "cap_color": [
+   0.91,
+   0.29,
+   0.227
+  ],
+  "extras": [
+   "mustache"
+  ],
+  "build": "wide"
+ },
+ "chef": {
+  "role": "cook, baker",
+  "skin": [
+   0.788,
+   0.584,
+   0.373
+  ],
+  "hair": "short",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pants": [
+   0.165,
+   0.165,
+   0.165
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 1.02,
+  "hat": "chef",
+  "extras": [
+   "apron",
+   "mustache"
+  ],
+  "build": "wide"
+ },
+ "scientist": {
+  "role": "scientist, inventor",
+  "skin": [
+   0.969,
+   0.863,
+   0.769
+  ],
+  "hair": "messy",
+  "hair_color": [
+   0.925,
+   0.925,
+   0.925
+  ],
+  "shirt": [
+   0.416,
+   0.784,
+   1.0
+  ],
+  "pants": [
+   0.227,
+   0.227,
+   0.282
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 1.0,
+  "extras": [
+   "labcoat",
+   "glasses"
+  ]
+ },
+ "doctor": {
+  "role": "doctor / nurse",
+  "skin": [
+   0.627,
+   0.416,
+   0.259
+  ],
+  "hair": "ponytail",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.478,
+   0.847,
+   0.784
+  ],
+  "pants": [
+   0.478,
+   0.847,
+   0.784
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.98,
+  "extras": [
+   "labcoat"
+  ]
+ },
+ "police": {
+  "role": "police officer",
+  "skin": [
+   0.886,
+   0.694,
+   0.514
+  ],
+  "hair": "buzz",
+  "hair_color": [
+   0.227,
+   0.141,
+   0.078
+  ],
+  "shirt": [
+   0.165,
+   0.227,
+   0.416
+  ],
+  "pants": [
+   0.118,
+   0.141,
+   0.251
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 1.05,
+  "extras": [
+   "collar",
+   "belt",
+   "sunglasses"
+  ],
+  "hat": "beanie",
+  "hat_color": [
+   0.118,
+   0.141,
+   0.251
+  ]
+ },
+ "mailman": {
+  "role": "mail carrier",
+  "skin": [
+   0.431,
+   0.267,
+   0.161
+  ],
+  "hair": "cap",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.29,
+   0.478,
+   0.847
+  ],
+  "pants": [
+   0.165,
+   0.227,
+   0.353
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 1.02,
+  "cap_color": [
+   0.165,
+   0.227,
+   0.353
+  ],
+  "extras": [
+   "shorts",
+   "belt"
+  ]
+ },
+ "shopkeeper": {
+  "role": "shop owner",
+  "skin": [
+   0.788,
+   0.584,
+   0.373
+  ],
+  "hair": "bob",
+  "hair_color": [
+   0.227,
+   0.141,
+   0.078
+  ],
+  "shirt": [
+   0.784,
+   0.29,
+   0.227
+  ],
+  "pants": [
+   0.227,
+   0.227,
+   0.227
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.98,
+  "extras": [
+   "apron"
+  ],
+  "apron_color": [
+   0.91,
+   0.886,
+   0.839
+  ]
+ },
+ "businessman": {
+  "role": "office worker, boss",
+  "skin": [
+   0.961,
+   0.8,
+   0.62
+  ],
+  "hair": "short",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.91,
+   0.91,
+   0.941
+  ],
+  "pants": [
+   0.165,
+   0.165,
+   0.227
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 1.04,
+  "extras": [
+   "collar",
+   "tie",
+   "jacket"
+  ],
+  "jacket_color": [
+   0.165,
+   0.165,
+   0.227
+  ],
+  "tie_color": [
+   0.165,
+   0.353,
+   0.784
+  ]
+ },
+ "farmer": {
+  "role": "farmer",
+  "skin": [
+   0.886,
+   0.694,
+   0.514
+  ],
+  "hair": "messy",
+  "hair_color": [
+   0.784,
+   0.384,
+   0.165
+  ],
+  "shirt": [
+   0.784,
+   0.29,
+   0.227
+  ],
+  "pants": [
+   0.227,
+   0.353,
+   0.541
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 1.03,
+  "extras": [
+   "beard",
+   "stripes"
+  ],
+  "stripe_color": [
+   0.165,
+   0.165,
+   0.165
+  ],
+  "build": "wide"
+ },
+ "grandma": {
+  "role": "grandmother",
+  "skin": [
+   0.969,
+   0.863,
+   0.769
+  ],
+  "hair": "bun",
+  "hair_color": [
+   0.925,
+   0.925,
+   0.925
+  ],
+  "shirt": [
+   0.659,
+   0.478,
+   0.847
+  ],
+  "pants": [
+   0.29,
+   0.267,
+   0.345
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.9,
+  "extras": [
+   "glasses",
+   "cardigan"
+  ]
+ },
+ "grandpa": {
+  "role": "grandfather",
+  "skin": [
+   0.886,
+   0.694,
+   0.514
+  ],
+  "hair": "grey_old",
+  "hair_color": [
+   0.722,
+   0.722,
+   0.737
+  ],
+  "shirt": [
+   0.541,
+   0.416,
+   0.29
+  ],
+  "pants": [
+   0.29,
+   0.251,
+   0.22
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.94,
+  "extras": [
+   "mustache",
+   "cardigan"
+  ]
+ },
+ "old_neighbor": {
+  "role": "grumpy old neighbour",
+  "skin": [
+   0.961,
+   0.8,
+   0.62
+  ],
+  "hair": "bald",
+  "hair_color": [
+   0.722,
+   0.722,
+   0.737
+  ],
+  "shirt": [
+   0.416,
+   0.416,
+   0.447
+  ],
+  "pants": [
+   0.227,
+   0.227,
+   0.227
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.95,
+  "extras": [
+   "beard"
+  ],
+  "build": "wide"
+ },
+ "king": {
+  "role": "king, ruler",
+  "skin": [
+   0.961,
+   0.8,
+   0.62
+  ],
+  "hair": "short",
+  "hair_color": [
+   0.925,
+   0.925,
+   0.925
+  ],
+  "shirt": [
+   0.659,
+   0.165,
+   0.227
+  ],
+  "pants": [
+   0.847,
+   0.69,
+   0.251
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 1.06,
+  "hat": "crown",
+  "extras": [
+   "beard",
+   "belt"
+  ],
+  "build": "wide"
+ },
+ "princess": {
+  "role": "princess",
+  "skin": [
+   0.627,
+   0.416,
+   0.259
+  ],
+  "hair": "long",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.91,
+   0.478,
+   0.847
+  ],
+  "pants": [
+   0.91,
+   0.478,
+   0.847
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.9,
+  "hat": "crown",
+  "extras": [
+   "dress"
+  ]
+ },
+ "magician": {
+  "role": "magician, mysterious adult",
+  "skin": [
+   0.969,
+   0.863,
+   0.769
+  ],
+  "hair": "short",
+  "hair_color": [
+   0.078,
+   0.063,
+   0.063
+  ],
+  "shirt": [
+   0.165,
+   0.125,
+   0.188
+  ],
+  "pants": [
+   0.165,
+   0.125,
+   0.188
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 1.02,
+  "hat": "tophat",
+  "hat_color": [
+   0.078,
+   0.078,
+   0.094
+  ],
+  "extras": [
+   "jacket",
+   "mustache"
+  ],
+  "jacket_color": [
+   0.078,
+   0.078,
+   0.094
+  ]
+ },
+ "party_kid": {
+  "role": "birthday kid",
+  "skin": [
+   0.788,
+   0.584,
+   0.373
+  ],
+  "hair": "curly",
+  "hair_color": [
+   0.227,
+   0.141,
+   0.078
+  ],
+  "shirt": [
+   0.227,
+   0.784,
+   0.659
+  ],
+  "pants": [
+   0.353,
+   0.29,
+   0.847
+  ],
+  "shoes": [
+   0.91,
+   0.91,
+   0.91
+  ],
+  "height": 0.82,
+  "hat": "party",
+  "hat_color": [
+   1.0,
+   0.353,
+   0.541
+  ],
+  "extras": []
+ }
+}

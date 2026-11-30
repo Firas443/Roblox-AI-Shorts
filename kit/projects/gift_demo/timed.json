@@ -1,0 +1,353 @@
+{
+ "dur": 14.74,
+ "voice": "viral_male",
+ "keys": [
+  "gift",
+  "cried",
+  "red",
+  "backpack",
+  "ever"
+ ],
+ "music": [
+  [
+   0,
+   "playful"
+  ],
+  [
+   0.2,
+   "sad"
+  ],
+  [
+   0.45,
+   "warm"
+  ],
+  [
+   0.8,
+   "triumph"
+  ]
+ ],
+ "cast": {
+  "Me": {
+   "skin": [
+    0.96,
+    0.8,
+    0.62
+   ],
+   "shirt": [
+    0.2,
+    0.62,
+    0.78
+   ],
+   "pants": [
+    0.22,
+    0.22,
+    0.3
+   ],
+   "hair": "spiky",
+   "hair_color": [
+    0.28,
+    0.16,
+    0.08
+   ],
+   "height": 0.82
+  },
+  "Mia": {
+   "skin": [
+    0.72,
+    0.5,
+    0.34
+   ],
+   "shirt": [
+    1.0,
+    0.6,
+    0.75
+   ],
+   "pants": [
+    0.35,
+    0.3,
+    0.6
+   ],
+   "hair": "pigtails",
+   "hair_color": [
+    0.1,
+    0.07,
+    0.05
+   ],
+   "cap_color": [
+    1.0,
+    0.85,
+    0.2
+   ],
+   "height": 0.76
+  }
+ },
+ "places": {
+  "SchoolGift": {
+   "base": "SchoolFront",
+   "props": [
+    [
+     "gift",
+     -4.6,
+     -1.8,
+     0,
+     {
+      "in_clear": true
+     }
+    ]
+   ]
+  },
+  "BusBag": {
+   "base": "BusStop",
+   "props": [
+    [
+     "backpack",
+     -3.4,
+     -1.6,
+     0,
+     {
+      "in_clear": true
+     }
+    ]
+   ]
+  }
+ },
+ "shots": [
+  {
+   "text": "Every kid at my school got a gift today. Everyone except Mia.",
+   "set": "SchoolGift",
+   "cam": "ws",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -2.6,
+      -0.4
+     ],
+     "anim": "hold",
+     "face": "grin",
+     "yaw": 20,
+     "hold": "gift"
+    },
+    {
+     "who": "Mia",
+     "at": [
+      3.6,
+      0.6
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": -20
+    }
+   ],
+   "move": "push",
+   "crowd": 6,
+   "crowdMood": "happy",
+   "reframe": [
+    "mcu:Mia"
+   ],
+   "t0": 0.0,
+   "t1": 3.62
+  },
+  {
+   "text": "She sat alone and cried.",
+   "set": "SchoolGift",
+   "cam": "mcu",
+   "subject": "Mia",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "actors": [
+    {
+     "who": "Mia",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "cry",
+     "face": "cry",
+     "yaw": 0
+    }
+   ],
+   "move": "creep",
+   "cut": "cut",
+   "t0": 3.62,
+   "t1": 5.42
+  },
+  {
+   "text": "So I gave her mine. She turned bright red.",
+   "set": "SchoolGift",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -1.6,
+      0.2
+     ],
+     "anim": "give",
+     "face": "smile",
+     "yaw": 50,
+     "hold": "gift",
+     "holdAt": [
+      [
+       1.0,
+       null
+      ]
+     ]
+    },
+    {
+     "who": "Mia",
+     "at": [
+      1.6,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "shock",
+     "yaw": -50,
+     "animAt": [
+      [
+       1.4,
+       "carry"
+      ]
+     ],
+     "faceAt": [
+      [
+       1.5,
+       "shy"
+      ]
+     ],
+     "holdAt": [
+      [
+       1.5,
+       "gift"
+      ]
+     ]
+    }
+   ],
+   "move": "creep",
+   "moveThings": [
+    [
+     "gift",
+     1.0,
+     1.5,
+     "@Mia",
+     0.5
+    ]
+   ],
+   "reframe": [
+    "mcu:Mia"
+   ],
+   "gestures": false,
+   "t0": 5.42,
+   "t1": 8.26
+  },
+  {
+   "text": "At the bus stop, she hugged me so hard I dropped my backpack.",
+   "set": "BusBag",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -1.4,
+      0.2
+     ],
+     "anim": "carry",
+     "face": "shock",
+     "yaw": 60,
+     "hold": "backpack",
+     "holdAt": [
+      [
+       1.6,
+       null
+      ]
+     ],
+     "animAt": [
+      [
+       1.6,
+       "hug"
+      ]
+     ]
+    },
+    {
+     "who": "Mia",
+     "at": [
+      1.4,
+      0.2
+     ],
+     "anim": "hug",
+     "face": "laugh",
+     "yaw": -60
+    }
+   ],
+   "move": "creep",
+   "moveThings": [
+    [
+     "backpack",
+     1.6,
+     2.1,
+     [
+      -0.6,
+      -1.0,
+      0
+     ],
+     0.4,
+     70
+    ]
+   ],
+   "gestures": false,
+   "t0": 8.26,
+   "t1": 12.14
+  },
+  {
+   "text": "Best day ever.",
+   "set": "BusBag",
+   "cam": "low",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "jump_joy",
+     "face": "laugh",
+     "yaw": 0
+    }
+   ],
+   "move": "creep",
+   "cut": "zoom",
+   "punchAt": [
+    0.5
+   ],
+   "t0": 12.14,
+   "t1": 14.74
+  }
+ ]
+}

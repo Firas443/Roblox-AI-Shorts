@@ -1,0 +1,1722 @@
+{
+ "dur": 95.191,
+ "voice": "viral_male",
+ "keys": [
+  "superpower",
+  "storms",
+  "lightning",
+  "fly",
+  "sun",
+  "floating",
+  "nothing",
+  "off",
+  "crying",
+  "hand",
+  "quiet",
+  "storm"
+ ],
+ "music": [
+  [
+   0,
+   "suspense"
+  ],
+  [
+   0.12,
+   "playful"
+  ],
+  [
+   0.33,
+   "sad"
+  ],
+  [
+   0.5,
+   "suspense"
+  ],
+  [
+   0.66,
+   "dark"
+  ],
+  [
+   0.78,
+   "warm"
+  ],
+  [
+   0.92,
+   "triumph"
+  ]
+ ],
+ "cast": {
+  "Me": {
+   "preset": "skater_kid",
+   "shirt": [
+    0.2,
+    0.7,
+    0.62
+   ]
+  },
+  "Pia": {
+   "preset": "little_sis"
+  },
+  "Rex": {
+   "preset": "bully_kid",
+   "shirt": [
+    0.35,
+    0.3,
+    0.6
+   ]
+  },
+  "Mom": {
+   "preset": "mom_b"
+  },
+  "Mailman": {
+   "preset": "mailman"
+  },
+  "Coach": {
+   "preset": "coach"
+  },
+  "Ava": {
+   "preset": "artist_girl"
+  },
+  "Teacher": {
+   "preset": "teacher"
+  }
+ },
+ "places": {
+  "MailStreet": {
+   "base": "Street",
+   "props": [
+    [
+     "mailbox",
+     3.4,
+     1.4,
+     0,
+     {
+      "in_clear": true
+     }
+    ],
+    [
+     "letter",
+     -2.4,
+     -0.2,
+     0,
+     {
+      "in_clear": true,
+      "s": 2.5
+     }
+    ]
+   ]
+  },
+  "GymHoop": {
+   "base": "Gym",
+   "props": [
+    [
+     "ball",
+     1.6,
+     0.6,
+     0,
+     {
+      "in_clear": true,
+      "s": 1.6
+     }
+    ]
+   ]
+  },
+  "SunStreet": {
+   "base": "Street",
+   "props": [
+    [
+     "sun",
+     0.2,
+     0.2,
+     0,
+     {
+      "s": 0.2,
+      "in_clear": true
+     }
+    ]
+   ]
+  },
+  "PiaRoom": {
+   "base": "Bedroom",
+   "props": [
+    [
+     "book",
+     -1.0,
+     2.0,
+     20,
+     {
+      "in_clear": true,
+      "s": 2.2
+     }
+    ],
+    [
+     "book",
+     0.2,
+     1.4,
+     -15,
+     {
+      "in_clear": true,
+      "name": "book2",
+      "color": "#3c7ae8",
+      "s": 2.2
+     }
+    ],
+    [
+     "book",
+     1.4,
+     2.2,
+     10,
+     {
+      "in_clear": true,
+      "name": "book3",
+      "color": "#3cae5a",
+      "s": 2.2
+     }
+    ]
+   ]
+  },
+  "Party": {
+   "base": "LivingRoom",
+   "props": [
+    [
+     "cake",
+     0.4,
+     2.4,
+     0,
+     {
+      "in_clear": true,
+      "tags": [
+       "candles"
+      ]
+     }
+    ]
+   ]
+  },
+  "MyRoom": {
+   "base": "Bedroom",
+   "props": []
+  },
+  "Fair": {
+   "base": "SchoolFront",
+   "props": []
+  }
+ },
+ "shots": [
+  {
+   "text": "Everyone in my town has a superpower. You get it on your tenth birthday.",
+   "set": "Street",
+   "cam": "low",
+   "subject": "Rex",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Rex",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "hands_on_head",
+     "face": "grimace",
+     "yaw": 0,
+     "fx": [
+      "bigstorm@-1",
+      "bolt@1.2"
+     ]
+    }
+   ],
+   "move": "push",
+   "aimUp": true,
+   "crowd": 6,
+   "crowdMood": "scared",
+   "flash": 1.2,
+   "impact": 1.2,
+   "t0": 0.0,
+   "t1": 3.76
+  },
+  {
+   "text": "Rex got storms. Lightning follows him everywhere.",
+   "set": "Street",
+   "cam": "cu",
+   "subject": "Rex",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Rex",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "angry",
+     "face": "angry",
+     "yaw": 0,
+     "fx": [
+      "storm@-1",
+      "bolt@0.6"
+     ]
+    }
+   ],
+   "move": "drift",
+   "aimUp": true,
+   "flash": 0.6,
+   "cut": "cut",
+   "t0": 3.76,
+   "t1": 6.217
+  },
+  {
+   "text": "Our mailman never walks to the door. The letters fly into the mailbox.",
+   "set": "MailStreet",
+   "cam": "two",
+   "subject": "Mailman",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Mailman",
+     "at": [
+      -2.4,
+      -0.2
+     ],
+     "anim": "point",
+     "face": "smile",
+     "yaw": 40,
+     "hold": "letter",
+     "holdAt": [
+      [
+       1.7,
+       null
+      ]
+     ]
+    }
+   ],
+   "move": "push",
+   "moveThings": [
+    [
+     "letter",
+     1.7,
+     2.8,
+     [
+      3.4,
+      1.4,
+      3.3
+     ],
+     1.5,
+     360
+    ]
+   ],
+   "focus": "mailbox",
+   "reframe": [
+    "ins"
+   ],
+   "gestures": false,
+   "unseen": [
+    "door"
+   ],
+   "t0": 6.217,
+   "t1": 9.737
+  },
+  {
+   "text": "Coach Dale never chases a ball. It flies back to his hand.",
+   "set": "GymHoop",
+   "cam": "ms",
+   "subject": "Coach",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Coach",
+     "at": [
+      -1.2,
+      -0.6
+     ],
+     "anim": "idle",
+     "face": "smug",
+     "yaw": 20,
+     "animAt": [
+      [
+       1.2,
+       "reach_up"
+      ],
+      [
+       2.3,
+       "hold"
+      ]
+     ],
+     "holdAt": [
+      [
+       2.2,
+       "ball"
+      ]
+     ]
+    }
+   ],
+   "move": "creep",
+   "moveThings": [
+    [
+     "ball",
+     1.2,
+     2.2,
+     "@Coach",
+     2.0,
+     0
+    ]
+   ],
+   "gestures": false,
+   "reframe": false,
+   "t0": 9.737,
+   "t1": 13.018
+  },
+  {
+   "text": "Ava holds a tiny sun. She brightens our whole street at night.",
+   "set": "SunStreet",
+   "cam": "ws",
+   "subject": "Ava",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Ava",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "hold",
+     "face": "proud",
+     "yaw": 0,
+     "hold": "sun"
+    }
+   ],
+   "move": "drift",
+   "reframe": [
+    "ms"
+   ],
+   "t0": 13.018,
+   "t1": 16.297
+  },
+  {
+   "text": "My little sister Pia got hers early. At six, her books started floating.",
+   "set": "PiaRoom",
+   "cam": "ws",
+   "subject": "Pia",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Pia",
+     "at": [
+      0.4,
+      -0.8
+     ],
+     "anim": "point_up",
+     "face": "excited",
+     "yaw": 0
+    }
+   ],
+   "move": "push",
+   "moveThings": [
+    [
+     "book",
+     2.2,
+     2.9,
+     [
+      -1.0,
+      2.0,
+      2.4
+     ],
+     0.3,
+     40
+    ],
+    [
+     "book2",
+     2.3000000000000003,
+     3.0,
+     [
+      0.2,
+      1.4,
+      3.2
+     ],
+     0.3,
+     -50
+    ],
+    [
+     "book3",
+     2.4000000000000004,
+     3.1,
+     [
+      1.4,
+      2.2,
+      2.8
+     ],
+     0.3,
+     60
+    ]
+   ],
+   "reframe": false,
+   "t0": 16.297,
+   "t1": 19.864
+  },
+  {
+   "text": "Mom cried happy tears. Pia just giggled.",
+   "set": "PiaRoom",
+   "cam": "two",
+   "subject": "Mom",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Mom",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "cover_mouth",
+     "face": "cry",
+     "yaw": 30
+    },
+    {
+     "who": "Pia",
+     "at": [
+      2.6,
+      -0.6
+     ],
+     "anim": "jump_joy",
+     "face": "laugh",
+     "yaw": -30
+    }
+   ],
+   "move": "creep",
+   "moveThings": [
+    [
+     "book",
+     0,
+     0.01,
+     [
+      -1.0,
+      2.0,
+      2.4
+     ],
+     0.3,
+     40
+    ],
+    [
+     "book2",
+     0.1,
+     0.11,
+     [
+      0.2,
+      1.4,
+      3.2
+     ],
+     0.3,
+     -50
+    ],
+    [
+     "book3",
+     0.2,
+     0.21000000000000002,
+     [
+      1.4,
+      2.2,
+      2.8
+     ],
+     0.3,
+     60
+    ]
+   ],
+   "animThings": {
+    "book": "float",
+    "book2": "float",
+    "book3": "float"
+   },
+   "cut": "cut",
+   "t0": 19.864,
+   "t1": 22.131
+  },
+  {
+   "text": "Then I turned ten. The whole street came to see.",
+   "set": "Party",
+   "cam": "ws",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -2.6,
+      -0.2
+     ],
+     "anim": "wave",
+     "face": "grin",
+     "yaw": 25
+    },
+    {
+     "who": "Mom",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "clap",
+     "face": "smile",
+     "yaw": -30
+    }
+   ],
+   "move": "drift",
+   "crowd": 6,
+   "crowdMood": "happy",
+   "cut": "fade",
+   "unseen": [
+    "street"
+   ],
+   "t0": 22.131,
+   "t1": 24.931
+  },
+  {
+   "text": "I blew out the candles. I waited. Nothing happened.",
+   "set": "Party",
+   "cam": "ms",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -1.3,
+      1.2
+     ],
+     "anim": "idle",
+     "face": "nervous",
+     "yaw": 35,
+     "faceAt": [
+      [
+       2.2,
+       "sad"
+      ]
+     ]
+    }
+   ],
+   "move": "push",
+   "crowd": 5,
+   "crowdMood": "sad",
+   "reframe": false,
+   "punchAt": [
+    2.6
+   ],
+   "cut": "cut",
+   "t0": 24.931,
+   "t1": 28.201
+  },
+  {
+   "text": "Nothing happened the next day. Or the next week.",
+   "set": "MyRoom",
+   "cam": "high",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "hug_knees",
+     "face": "sad",
+     "yaw": 0
+    }
+   ],
+   "move": "creep",
+   "cut": "fade",
+   "t0": 28.201,
+   "t1": 30.765
+  },
+  {
+   "text": "At school, kids whispered behind my back. The boy with no power.",
+   "set": "Classroom",
+   "cam": "mcu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "sad",
+     "face": "worried",
+     "yaw": 0
+    }
+   ],
+   "move": "drift",
+   "crowd": 6,
+   "crowdMood": "neutral",
+   "gestures": false,
+   "t0": 30.765,
+   "t1": 34.424
+  },
+  {
+   "text": "Rex laughed the loudest. Thunder cracked when he did.",
+   "set": "Classroom",
+   "cam": "low",
+   "subject": "Rex",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Rex",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "point",
+     "face": "laugh",
+     "yaw": 0,
+     "fx": [
+      "bolt@1.4"
+     ]
+    }
+   ],
+   "move": "push",
+   "flash": 1.4,
+   "aimUp": true,
+   "cut": "cut",
+   "t0": 34.424,
+   "t1": 36.984
+  },
+  {
+   "text": "Pia was the only one who didn't care. She floated books just to make me smile.",
+   "set": "PiaRoom",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -2.4,
+      -0.8
+     ],
+     "anim": "idle",
+     "face": "sad",
+     "yaw": 30,
+     "faceAt": [
+      [
+       2.6,
+       "smile"
+      ]
+     ]
+    },
+    {
+     "who": "Pia",
+     "at": [
+      2.6,
+      -0.8
+     ],
+     "anim": "point_up",
+     "face": "grin",
+     "yaw": -30
+    }
+   ],
+   "move": "push",
+   "moveThings": [
+    [
+     "book",
+     0.4,
+     1.4,
+     [
+      -1.0,
+      2.0,
+      2.4
+     ],
+     0.3,
+     40
+    ],
+    [
+     "book2",
+     0.5,
+     1.5,
+     [
+      0.2,
+      1.4,
+      3.2
+     ],
+     0.3,
+     -50
+    ],
+    [
+     "book3",
+     0.6000000000000001,
+     1.5999999999999999,
+     [
+      1.4,
+      2.2,
+      2.8
+     ],
+     0.3,
+     60
+    ]
+   ],
+   "animThings": {
+    "book": "float",
+    "book2": "float",
+    "book3": "float"
+   },
+   "t0": 36.984,
+   "t1": 41.224
+  },
+  {
+   "text": "One night, I held her hand. Her books fell down.",
+   "set": "PiaRoom",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -1.4,
+      -0.6
+     ],
+     "anim": "hold_hand",
+     "face": "smile",
+     "yaw": 50,
+     "faceAt": [
+      [
+       1.8,
+       "shock"
+      ]
+     ]
+    },
+    {
+     "who": "Pia",
+     "at": [
+      1.4,
+      -0.6
+     ],
+     "anim": "hold_hand",
+     "face": "smile",
+     "yaw": -50,
+     "faceAt": [
+      [
+       1.8,
+       "surprised"
+      ]
+     ]
+    }
+   ],
+   "move": "push",
+   "moveThings": [
+    [
+     "book",
+     0,
+     0.01,
+     [
+      -1.0,
+      2.0,
+      2.4
+     ],
+     0.3,
+     40
+    ],
+    [
+     "book2",
+     0.1,
+     0.11,
+     [
+      0.2,
+      1.4,
+      3.2
+     ],
+     0.3,
+     -50
+    ],
+    [
+     "book3",
+     0.2,
+     0.21000000000000002,
+     [
+      1.4,
+      2.2,
+      2.8
+     ],
+     0.3,
+     60
+    ],
+    [
+     "book",
+     1.6,
+     2.0,
+     [
+      -1.0,
+      2.0,
+      0
+     ],
+     0,
+     30
+    ],
+    [
+     "book2",
+     1.6,
+     2.0,
+     [
+      0.2,
+      1.4,
+      0
+     ],
+     0,
+     -30
+    ],
+    [
+     "book3",
+     1.6,
+     2.0,
+     [
+      1.4,
+      2.2,
+      0
+     ],
+     0,
+     20
+    ]
+   ],
+   "punchAt": [
+    1.8
+   ],
+   "reframe": false,
+   "gestures": false,
+   "t0": 41.224,
+   "t1": 44.024
+  },
+  {
+   "text": "She tried again. Nothing. Then I let go.",
+   "set": "PiaRoom",
+   "cam": "two",
+   "subject": "Pia",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Pia",
+     "at": [
+      3.2,
+      -0.2
+     ],
+     "anim": "point_up",
+     "face": "confused",
+     "yaw": -30
+    },
+    {
+     "who": "Me",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "idle",
+     "face": "worried",
+     "yaw": 30
+    }
+   ],
+   "move": "push",
+   "cut": "cut",
+   "gestures": false,
+   "t0": 44.024,
+   "t1": 46.897
+  },
+  {
+   "text": "Her books flew right back up. My power was real.",
+   "set": "PiaRoom",
+   "cam": "ws",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Pia",
+     "at": [
+      3.2,
+      -0.2
+     ],
+     "anim": "cheer",
+     "face": "excited",
+     "yaw": -30
+    },
+    {
+     "who": "Me",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "shock",
+     "face": "shock",
+     "yaw": 30
+    }
+   ],
+   "move": "push",
+   "moveThings": [
+    [
+     "book",
+     0.1,
+     0.7,
+     [
+      -1.0,
+      2.0,
+      2.4
+     ],
+     0.3,
+     40
+    ],
+    [
+     "book2",
+     0.2,
+     0.7999999999999999,
+     [
+      0.2,
+      1.4,
+      3.2
+     ],
+     0.3,
+     -50
+    ],
+    [
+     "book3",
+     0.30000000000000004,
+     0.8999999999999999,
+     [
+      1.4,
+      2.2,
+      2.8
+     ],
+     0.3,
+     60
+    ]
+   ],
+   "reframe": false,
+   "t0": 46.897,
+   "t1": 49.697
+  },
+  {
+   "text": "I didn't have a power. I had an off switch.",
+   "set": "MyRoom",
+   "cam": "ecu",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 0
+    }
+   ],
+   "move": "push",
+   "t0": 49.697,
+   "t1": 52.497
+  },
+  {
+   "text": "After that, I kept my hands to myself. I never touched anyone.",
+   "set": "Classroom",
+   "cam": "top",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "cross_arms",
+     "face": "sad",
+     "yaw": 0
+    }
+   ],
+   "move": "push",
+   "crowd": 5,
+   "crowdMood": "neutral",
+   "cut": "fade",
+   "t0": 52.497,
+   "t1": 55.923
+  },
+  {
+   "text": "Then came the school fair. Rex's storm was bigger than ever.",
+   "set": "Fair",
+   "cam": "ws",
+   "subject": "Rex",
+   "mood": "storm",
+   "moodx": [
+    0.6,
+    0.6
+   ],
+   "actors": [
+    {
+     "who": "Rex",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "hands_on_head",
+     "face": "grimace",
+     "yaw": 0,
+     "fx": [
+      "bigstorm@-1"
+     ]
+    }
+   ],
+   "move": "creep",
+   "aimUp": true,
+   "crowd": 7,
+   "crowdMood": "scared",
+   "reframe": [
+    "low"
+   ],
+   "t0": 55.923,
+   "t1": 58.963
+  },
+  {
+   "text": "Lightning cracked over the school. Everyone screamed and ran.",
+   "set": "Fair",
+   "cam": "ws",
+   "subject": "Rex",
+   "mood": "storm",
+   "moodx": [
+    0.6,
+    0.6
+   ],
+   "actors": [
+    {
+     "who": "Teacher",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "flee",
+     "walkTo": [
+      -7,
+      -2
+     ],
+     "face": "scared",
+     "yaw": -60
+    },
+    {
+     "who": "Rex",
+     "at": [
+      3.0,
+      1.2
+     ],
+     "anim": "hands_on_head",
+     "face": "grimace",
+     "yaw": -20,
+     "fx": [
+      "bigstorm@-1",
+      "bolt@0.5"
+     ]
+    }
+   ],
+   "move": "drift",
+   "crowd": 7,
+   "crowdMood": "scared",
+   "flash": 0.5,
+   "impact": 0.5,
+   "aimUp": true,
+   "cut": "flash",
+   "reframe": false,
+   "t0": 58.963,
+   "t1": 61.749
+  },
+  {
+   "text": "The teachers tried their powers. Nothing could reach him.",
+   "set": "Fair",
+   "cam": "two",
+   "subject": "Rex",
+   "mood": "storm",
+   "moodx": [
+    0.6,
+    0.6
+   ],
+   "actors": [
+    {
+     "who": "Teacher",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "point",
+     "face": "determined",
+     "yaw": 40,
+     "faceAt": [
+      [
+       2.2,
+       "worried"
+      ]
+     ]
+    },
+    {
+     "who": "Rex",
+     "at": [
+      3.2,
+      -0.2
+     ],
+     "anim": "hands_on_head",
+     "face": "grimace",
+     "yaw": -30,
+     "fx": [
+      "bigstorm@-1"
+     ]
+    }
+   ],
+   "move": "push",
+   "t0": 61.749,
+   "t1": 64.551
+  },
+  {
+   "text": "Then I saw Rex's face. He wasn't angry. He was crying.",
+   "set": "Fair",
+   "cam": "cu",
+   "subject": "Rex",
+   "mood": "storm",
+   "moodx": [
+    0.6,
+    0.6
+   ],
+   "actors": [
+    {
+     "who": "Rex",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "cry",
+     "face": "cry",
+     "yaw": 0,
+     "fx": [
+      "storm@-1"
+     ]
+    }
+   ],
+   "move": "creep",
+   "cut": "cut",
+   "unseen": [
+    "face"
+   ],
+   "reframe": false,
+   "t0": 64.551,
+   "t1": 67.972
+  },
+  {
+   "text": "He couldn't stop it. He never could.",
+   "set": "Fair",
+   "cam": "high",
+   "subject": "Rex",
+   "mood": "storm",
+   "moodx": [
+    0.6,
+    0.6
+   ],
+   "actors": [
+    {
+     "who": "Rex",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "wipe_tears",
+     "face": "cry",
+     "yaw": 0,
+     "fx": [
+      "storm@-1"
+     ]
+    }
+   ],
+   "move": "drift",
+   "t0": 67.972,
+   "t1": 70.052
+  },
+  {
+   "text": "Everyone ran from the storm. I walked into it.",
+   "set": "Fair",
+   "cam": "ws",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    0.6,
+    0.6
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -6.0,
+      -1.2
+     ],
+     "walkTo": [
+      -1.6,
+      -0.2
+     ],
+     "anim": "walk",
+     "face": "determined",
+     "yaw": 60
+    },
+    {
+     "who": "Rex",
+     "at": [
+      1.6,
+      0.4
+     ],
+     "anim": "cry",
+     "face": "cry",
+     "yaw": -40,
+     "fx": [
+      "bigstorm@-1"
+     ]
+    }
+   ],
+   "move": "push",
+   "crowd": 6,
+   "crowdMood": "scared",
+   "reframe": false,
+   "t0": 70.052,
+   "t1": 72.612
+  },
+  {
+   "text": "I took his hand.",
+   "set": "Fair",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    0.6,
+    0.6
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -1.4,
+      -0.2
+     ],
+     "anim": "hold_hand",
+     "face": "determined",
+     "yaw": 55
+    },
+    {
+     "who": "Rex",
+     "at": [
+      1.4,
+      -0.2
+     ],
+     "anim": "hold_hand",
+     "face": "cry",
+     "yaw": -55,
+     "fx": [
+      "bigstorm@-1"
+     ]
+    }
+   ],
+   "move": "creep",
+   "aimUp": true,
+   "punchAt": [
+    0.6
+   ],
+   "gestures": false,
+   "cut": "cut",
+   "t0": 72.612,
+   "t1": 74.012
+  },
+  {
+   "text": "And the sky went quiet. No rain. No thunder.",
+   "set": "Fair",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -1.4,
+      -0.2
+     ],
+     "anim": "hold_hand",
+     "face": "smile",
+     "yaw": 55
+    },
+    {
+     "who": "Rex",
+     "at": [
+      1.4,
+      -0.2
+     ],
+     "anim": "hold_hand",
+     "face": "surprised",
+     "yaw": -55
+    }
+   ],
+   "move": "drift",
+   "aimUp": true,
+   "crowd": 6,
+   "crowdMood": "happy",
+   "cut": "flash",
+   "gestures": false,
+   "unseen": [
+    "rain",
+    "thunder"
+   ],
+   "t0": 74.012,
+   "t1": 76.838
+  },
+  {
+   "text": "Rex looked at me and cried harder. He whispered thank you.",
+   "set": "Fair",
+   "cam": "cu",
+   "subject": "Rex",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Rex",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "wipe_tears",
+     "face": "cry",
+     "yaw": -10,
+     "faceAt": [
+      [
+       2.4,
+       "smile"
+      ]
+     ],
+     "talk": [
+      2.2,
+      99
+     ]
+    }
+   ],
+   "move": "push",
+   "reframe": false,
+   "t0": 76.838,
+   "t1": 79.878
+  },
+  {
+   "text": "For years, his storm never stopped. Not even when he slept.",
+   "set": "Fair",
+   "cam": "two",
+   "subject": "Rex",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Rex",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 30,
+     "faceAt": [
+      [
+       2.4,
+       "smile"
+      ]
+     ]
+    },
+    {
+     "who": "Me",
+     "at": [
+      3.2,
+      -0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": -30
+    }
+   ],
+   "move": "creep",
+   "unseen": [
+    "storm"
+   ],
+   "t0": 79.878,
+   "t1": 83.111
+  },
+  {
+   "text": "Now Rex walks home with me. The sky stays blue above us.",
+   "set": "Street",
+   "cam": "ws",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Rex",
+     "at": [
+      -6.0,
+      -0.6
+     ],
+     "walkTo": [
+      -1.8,
+      -0.6
+     ],
+     "anim": "walk",
+     "face": "grin",
+     "yaw": 20
+    },
+    {
+     "who": "Me",
+     "at": [
+      -3.4,
+      -0.4
+     ],
+     "walkTo": [
+      1.6,
+      -0.4
+     ],
+     "anim": "walk",
+     "face": "smile",
+     "yaw": -20
+    }
+   ],
+   "move": "drift",
+   "aimUp": true,
+   "cut": "whip",
+   "reframe": [
+    "two"
+   ],
+   "unseen": [
+    "home"
+   ],
+   "t0": 83.111,
+   "t1": 86.391
+  },
+  {
+   "text": "Pia still floats my books. I just don't touch them.",
+   "set": "PiaRoom",
+   "cam": "two",
+   "subject": "Pia",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Pia",
+     "at": [
+      3.2,
+      -0.2
+     ],
+     "anim": "point_up",
+     "face": "laugh",
+     "yaw": -30
+    },
+    {
+     "who": "Me",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "cross_arms",
+     "face": "grin",
+     "yaw": 30
+    }
+   ],
+   "move": "push",
+   "moveThings": [
+    [
+     "book",
+     0,
+     0.01,
+     [
+      -1.0,
+      2.0,
+      2.4
+     ],
+     0.3,
+     40
+    ],
+    [
+     "book2",
+     0.1,
+     0.11,
+     [
+      0.2,
+      1.4,
+      3.2
+     ],
+     0.3,
+     -50
+    ],
+    [
+     "book3",
+     0.2,
+     0.21000000000000002,
+     [
+      1.4,
+      2.2,
+      2.8
+     ],
+     0.3,
+     60
+    ]
+   ],
+   "animThings": {
+    "book": "float",
+    "book2": "float",
+    "book3": "float"
+   },
+   "t0": 86.391,
+   "t1": 89.191
+  },
+  {
+   "text": "Everyone in my town has a superpower.",
+   "set": "Street",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -1.4,
+      -0.2
+     ],
+     "anim": "hold_hand",
+     "face": "smile",
+     "yaw": 40
+    },
+    {
+     "who": "Rex",
+     "at": [
+      1.4,
+      -0.2
+     ],
+     "anim": "hold_hand",
+     "face": "smile",
+     "yaw": -40
+    }
+   ],
+   "move": "push",
+   "crowd": 5,
+   "crowdMood": "happy",
+   "gestures": false,
+   "cut": "zoom_out",
+   "t0": 89.191,
+   "t1": 91.271
+  },
+  {
+   "text": "Mine is holding on until the storm stops.",
+   "set": "Street",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "move": "push",
+   "punchAt": [
+    1.4
+   ],
+   "unseen": [
+    "storm"
+   ],
+   "t0": 91.271,
+   "t1": 95.191
+  }
+ ]
+}

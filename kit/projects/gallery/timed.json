@@ -1,0 +1,1656 @@
+{
+ "dur": 58.0,
+ "cast": {
+  "Me": {
+   "skin": [
+    0.96,
+    0.8,
+    0.62
+   ],
+   "shirt": [
+    0.2,
+    0.62,
+    0.78
+   ],
+   "pants": [
+    0.22,
+    0.22,
+    0.3
+   ],
+   "hair": "spiky",
+   "hair_color": [
+    0.28,
+    0.16,
+    0.08
+   ]
+  }
+ },
+ "shots": [
+  {
+   "text": "[clap]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "clap",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 0.0,
+   "t1": 1.0
+  },
+  {
+   "text": "[thumbs_up]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "thumbs_up",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 1.0,
+   "t1": 2.0
+  },
+  {
+   "text": "[salute]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "salute",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 2.0,
+   "t1": 3.0
+  },
+  {
+   "text": "[arms_open]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "arms_open",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 3.0,
+   "t1": 4.0
+  },
+  {
+   "text": "[hands_hips]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "hands_hips",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 4.0,
+   "t1": 5.0
+  },
+  {
+   "text": "[bow]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "bow",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 5.0,
+   "t1": 6.0
+  },
+  {
+   "text": "[peek]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "peek",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 6.0,
+   "t1": 7.0
+  },
+  {
+   "text": "[crouch]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "crouch",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 7.0,
+   "t1": 8.0
+  },
+  {
+   "text": "[reach_up]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "reach_up",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 8.0,
+   "t1": 9.0
+  },
+  {
+   "text": "[push]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "push",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 9.0,
+   "t1": 10.0
+  },
+  {
+   "text": "[pull]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "pull",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 10.0,
+   "t1": 11.0
+  },
+  {
+   "text": "[pray]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "pray",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 11.0,
+   "t1": 12.0
+  },
+  {
+   "text": "[yawn]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "yawn",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 12.0,
+   "t1": 13.0
+  },
+  {
+   "text": "[scratch_head]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "scratch_head",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 13.0,
+   "t1": 14.0
+  },
+  {
+   "text": "[phone]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "phone",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 14.0,
+   "t1": 15.0
+  },
+  {
+   "text": "[read]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "read",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 15.0,
+   "t1": 16.0
+  },
+  {
+   "text": "[wipe_tears]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "wipe_tears",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 16.0,
+   "t1": 17.0
+  },
+  {
+   "text": "[flinch]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "flinch",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 17.0,
+   "t1": 18.0
+  },
+  {
+   "text": "[slump]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "slump",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 18.0,
+   "t1": 19.0
+  },
+  {
+   "text": "[surrender]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "surrender",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 19.0,
+   "t1": 20.0
+  },
+  {
+   "text": "[head_tilt]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "head_tilt",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 20.0,
+   "t1": 21.0
+  },
+  {
+   "text": "[what]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "what",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 21.0,
+   "t1": 22.0
+  },
+  {
+   "text": "[dance]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "dance",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 22.0,
+   "t1": 23.0
+  },
+  {
+   "text": "[sit_floor]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "sit_floor",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 23.0,
+   "t1": 24.0
+  },
+  {
+   "text": "[hug_knees]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "hug_knees",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 24.0,
+   "t1": 25.0
+  },
+  {
+   "text": "[stomp]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "stomp",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 25.0,
+   "t1": 26.0
+  },
+  {
+   "text": "[shiver]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "shiver",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 26.0,
+   "t1": 27.0
+  },
+  {
+   "text": "[point_up]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "point_up",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 27.0,
+   "t1": 28.0
+  },
+  {
+   "text": "[hands_on_head]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "hands_on_head",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 28.0,
+   "t1": 29.0
+  },
+  {
+   "text": "[cover_mouth]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "cover_mouth",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 29.0,
+   "t1": 30.0
+  },
+  {
+   "text": "[fist_pump]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "fist_pump",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 30.0,
+   "t1": 31.0
+  },
+  {
+   "text": "[kick]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "kick",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 31.0,
+   "t1": 32.0
+  },
+  {
+   "text": "[wave_both]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "wave_both",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 32.0,
+   "t1": 33.0
+  },
+  {
+   "text": "[sneak]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "sneak",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 33.0,
+   "t1": 34.0
+  },
+  {
+   "text": "[flee]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "flee",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 34.0,
+   "t1": 35.0
+  },
+  {
+   "text": "[hold]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "hold",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 35.0,
+   "t1": 36.0
+  },
+  {
+   "text": "[carry]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "carry",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 36.0,
+   "t1": 37.0
+  },
+  {
+   "text": "[give]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "give",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 37.0,
+   "t1": 38.0
+  },
+  {
+   "text": "[hug]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "hug",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 38.0,
+   "t1": 39.0
+  },
+  {
+   "text": "[cry]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "cry",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 39.0,
+   "t1": 40.0
+  },
+  {
+   "text": "[kneel]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "kneel",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 40.0,
+   "t1": 41.0
+  },
+  {
+   "text": "[look_back]",
+   "set": "Park",
+   "cam": "mls",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "look_back",
+     "face": "neutral",
+     "yaw": 25
+    }
+   ],
+   "t0": 41.0,
+   "t1": 42.0
+  },
+  {
+   "text": "[surprised]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "surprised",
+     "yaw": 0
+    }
+   ],
+   "t0": 42.0,
+   "t1": 43.0
+  },
+  {
+   "text": "[excited]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "excited",
+     "yaw": 0
+    }
+   ],
+   "t0": 43.0,
+   "t1": 44.0
+  },
+  {
+   "text": "[love]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "love",
+     "yaw": 0
+    }
+   ],
+   "t0": 44.0,
+   "t1": 45.0
+  },
+  {
+   "text": "[wink]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "wink",
+     "yaw": 0
+    }
+   ],
+   "t0": 45.0,
+   "t1": 46.0
+  },
+  {
+   "text": "[confused]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "confused",
+     "yaw": 0
+    }
+   ],
+   "t0": 46.0,
+   "t1": 47.0
+  },
+  {
+   "text": "[disgust]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "disgust",
+     "yaw": 0
+    }
+   ],
+   "t0": 47.0,
+   "t1": 48.0
+  },
+  {
+   "text": "[sleepy]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "sleepy",
+     "yaw": 0
+    }
+   ],
+   "t0": 48.0,
+   "t1": 49.0
+  },
+  {
+   "text": "[bored]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "bored",
+     "yaw": 0
+    }
+   ],
+   "t0": 49.0,
+   "t1": 50.0
+  },
+  {
+   "text": "[determined]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "determined",
+     "yaw": 0
+    }
+   ],
+   "t0": 50.0,
+   "t1": 51.0
+  },
+  {
+   "text": "[evil]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "evil",
+     "yaw": 0
+    }
+   ],
+   "t0": 51.0,
+   "t1": 52.0
+  },
+  {
+   "text": "[nervous]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "nervous",
+     "yaw": 0
+    }
+   ],
+   "t0": 52.0,
+   "t1": 53.0
+  },
+  {
+   "text": "[proud]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "proud",
+     "yaw": 0
+    }
+   ],
+   "t0": 53.0,
+   "t1": 54.0
+  },
+  {
+   "text": "[pout]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "pout",
+     "yaw": 0
+    }
+   ],
+   "t0": 54.0,
+   "t1": 55.0
+  },
+  {
+   "text": "[grimace]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "grimace",
+     "yaw": 0
+    }
+   ],
+   "t0": 55.0,
+   "t1": 56.0
+  },
+  {
+   "text": "[cry]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "cry",
+     "yaw": 0
+    }
+   ],
+   "t0": 56.0,
+   "t1": 57.0
+  },
+  {
+   "text": "[shy]",
+   "set": "Park",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "shy",
+     "yaw": 0
+    }
+   ],
+   "t0": 57.0,
+   "t1": 58.0
+  }
+ ],
+ "whip": false,
+ "ambience": false
+}

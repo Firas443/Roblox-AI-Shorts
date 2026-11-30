@@ -1,0 +1,1650 @@
+{
+ "dur": 88.072,
+ "voice": "viral_male",
+ "keys": [
+  "reflection",
+  "mirror",
+  "glow",
+  "exactly",
+  "secret",
+  "nobody",
+  "scared",
+  "seen",
+  "brother"
+ ],
+ "music": [
+  [
+   0,
+   "suspense"
+  ],
+  [
+   0.2,
+   "playful"
+  ],
+  [
+   0.45,
+   "sad"
+  ],
+  [
+   0.6,
+   "dark"
+  ],
+  [
+   0.72,
+   "sad"
+  ],
+  [
+   0.85,
+   "warm"
+  ]
+ ],
+ "cast": {
+  "Me": {
+   "skin": [
+    0.96,
+    0.8,
+    0.62
+   ],
+   "shirt": [
+    0.2,
+    0.62,
+    0.78
+   ],
+   "pants": [
+    0.22,
+    0.22,
+    0.3
+   ],
+   "hair": "spiky",
+   "hair_color": [
+    0.28,
+    0.16,
+    0.08
+   ],
+   "height": 0.82
+  },
+  "Twin": {
+   "skin": [
+    0.96,
+    0.8,
+    0.62
+   ],
+   "shirt": [
+    0.2,
+    0.62,
+    0.78
+   ],
+   "pants": [
+    0.22,
+    0.22,
+    0.3
+   ],
+   "hair": "spiky",
+   "hair_color": [
+    0.28,
+    0.16,
+    0.08
+   ],
+   "height": 0.82
+  },
+  "Leo": {
+   "skin": [
+    0.55,
+    0.36,
+    0.24
+   ],
+   "shirt": [
+    0.88,
+    0.3,
+    0.25
+   ],
+   "pants": [
+    0.2,
+    0.3,
+    0.55
+   ],
+   "hair": "curly",
+   "hair_color": [
+    0.08,
+    0.06,
+    0.05
+   ],
+   "height": 0.84
+  },
+  "LeoCopy": {
+   "skin": [
+    0.55,
+    0.36,
+    0.24
+   ],
+   "shirt": [
+    0.88,
+    0.3,
+    0.25
+   ],
+   "pants": [
+    0.2,
+    0.3,
+    0.55
+   ],
+   "hair": "curly",
+   "hair_color": [
+    0.08,
+    0.06,
+    0.05
+   ],
+   "height": 0.84
+  },
+  "Mom": {
+   "skin": [
+    0.96,
+    0.8,
+    0.62
+   ],
+   "shirt": [
+    0.85,
+    0.5,
+    0.6
+   ],
+   "pants": [
+    0.25,
+    0.22,
+    0.3
+   ],
+   "hair": "long",
+   "hair_color": [
+    0.3,
+    0.17,
+    0.08
+   ],
+   "height": 0.97
+  },
+  "Teacher": {
+   "skin": [
+    0.92,
+    0.76,
+    0.62
+   ],
+   "shirt": [
+    0.45,
+    0.55,
+    0.4
+   ],
+   "pants": [
+    0.25,
+    0.25,
+    0.28
+   ],
+   "hair": "bun",
+   "hair_color": [
+    0.25,
+    0.18,
+    0.12
+   ],
+   "extras": [
+    "glasses",
+    "cardigan"
+   ],
+   "sleeves": "long"
+  }
+ },
+ "things": {
+  "cake": [
+   [
+    "block",
+    "#8a5a3a",
+    [
+     1.8,
+     1.4,
+     0.15
+    ],
+    [
+     0,
+     0,
+     2.3
+    ]
+   ],
+   [
+    "block",
+    "#6a4430",
+    [
+     0.2,
+     0.2,
+     2.2
+    ],
+    [
+     -0.7,
+     -0.5,
+     1.1
+    ]
+   ],
+   [
+    "block",
+    "#6a4430",
+    [
+     0.2,
+     0.2,
+     2.2
+    ],
+    [
+     0.7,
+     -0.5,
+     1.1
+    ]
+   ],
+   [
+    "block",
+    "#6a4430",
+    [
+     0.2,
+     0.2,
+     2.2
+    ],
+    [
+     -0.7,
+     0.5,
+     1.1
+    ]
+   ],
+   [
+    "block",
+    "#6a4430",
+    [
+     0.2,
+     0.2,
+     2.2
+    ],
+    [
+     0.7,
+     0.5,
+     1.1
+    ]
+   ],
+   [
+    "tube",
+    "#f4a6c0",
+    0.62,
+    0.55,
+    [
+     0,
+     0,
+     2.65
+    ]
+   ],
+   [
+    "tube",
+    "#fff4e8",
+    0.64,
+    0.1,
+    [
+     0,
+     0,
+     2.95
+    ]
+   ],
+   [
+    "tube",
+    "#ffd24a",
+    0.05,
+    0.35,
+    [
+     0.45,
+     0.0,
+     3.15
+    ],
+    {
+     "glow": 2
+    }
+   ],
+   [
+    "tube",
+    "#ffd24a",
+    0.05,
+    0.35,
+    [
+     0.36,
+     0.26,
+     3.15
+    ],
+    {
+     "glow": 2
+    }
+   ],
+   [
+    "tube",
+    "#ffd24a",
+    0.05,
+    0.35,
+    [
+     0.14,
+     0.43,
+     3.15
+    ],
+    {
+     "glow": 2
+    }
+   ],
+   [
+    "tube",
+    "#ffd24a",
+    0.05,
+    0.35,
+    [
+     -0.14,
+     0.43,
+     3.15
+    ],
+    {
+     "glow": 2
+    }
+   ],
+   [
+    "tube",
+    "#ffd24a",
+    0.05,
+    0.35,
+    [
+     -0.36,
+     0.26,
+     3.15
+    ],
+    {
+     "glow": 2
+    }
+   ],
+   [
+    "tube",
+    "#ffd24a",
+    0.05,
+    0.35,
+    [
+     -0.45,
+     0.0,
+     3.15
+    ],
+    {
+     "glow": 2
+    }
+   ],
+   [
+    "tube",
+    "#ffd24a",
+    0.05,
+    0.35,
+    [
+     -0.36,
+     -0.26,
+     3.15
+    ],
+    {
+     "glow": 2
+    }
+   ],
+   [
+    "tube",
+    "#ffd24a",
+    0.05,
+    0.35,
+    [
+     -0.14,
+     -0.43,
+     3.15
+    ],
+    {
+     "glow": 2
+    }
+   ],
+   [
+    "tube",
+    "#ffd24a",
+    0.05,
+    0.35,
+    [
+     0.14,
+     -0.43,
+     3.15
+    ],
+    {
+     "glow": 2
+    }
+   ],
+   [
+    "tube",
+    "#ffd24a",
+    0.05,
+    0.35,
+    [
+     0.36,
+     -0.26,
+     3.15
+    ],
+    {
+     "glow": 2
+    }
+   ]
+  ],
+  "mirror": [
+   [
+    "block",
+    "#6a4a30",
+    [
+     3.0,
+     0.3,
+     5.6
+    ],
+    [
+     0,
+     0,
+     2.9
+    ]
+   ],
+   [
+    "block",
+    "#c9d6dc",
+    [
+     2.5,
+     0.12,
+     5.0
+    ],
+    [
+     0,
+     -0.18,
+     2.9
+    ],
+    {
+     "metal": true
+    }
+   ],
+   [
+    "block",
+    "#6a4a30",
+    [
+     0.4,
+     1.2,
+     0.3
+    ],
+    [
+     -1.1,
+     0.4,
+     0.15
+    ]
+   ],
+   [
+    "block",
+    "#6a4a30",
+    [
+     0.4,
+     1.2,
+     0.3
+    ],
+    [
+     1.1,
+     0.4,
+     0.15
+    ]
+   ]
+  ],
+  "glow": [
+   [
+    "block",
+    "#bfe8ff",
+    [
+     2.5,
+     0.1,
+     5.0
+    ],
+    [
+     0,
+     0,
+     2.9
+    ],
+    {
+     "glow": 4
+    }
+   ]
+  ],
+  "star": [
+   [
+    "tube",
+    "#6a6a6a",
+    0.07,
+    3.0,
+    [
+     0,
+     0,
+     1.5
+    ]
+   ],
+   [
+    "block",
+    "#ffd02a",
+    [
+     1.1,
+     0.18,
+     1.1
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      45,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#ffd02a",
+    [
+     1.1,
+     0.18,
+     1.1
+    ],
+    [
+     0,
+     0,
+     3.6
+    ],
+    {
+     "glow": 1.5
+    }
+   ]
+  ],
+  "ball": [
+   [
+    "ball",
+    "#e8792a",
+    0.75,
+    [
+     0,
+     0,
+     0.75
+    ]
+   ]
+  ]
+ },
+ "places": {
+  "MyRoom": {
+   "base": "Bedroom",
+   "props": [
+    [
+     "mirror",
+     0,
+     6.4,
+     0,
+     {
+      "name": "mirror",
+      "in_clear": true
+     }
+    ]
+   ]
+  },
+  "MyRoomCake": {
+   "base": "Bedroom",
+   "props": [
+    [
+     "mirror",
+     0,
+     6.4,
+     0,
+     {
+      "name": "mirror",
+      "in_clear": true
+     }
+    ],
+    [
+     "cake",
+     0.2,
+     2.2,
+     0,
+     {
+      "in_clear": true,
+      "tags": [
+       "candles"
+      ]
+     }
+    ]
+   ]
+  },
+  "MyRoomGlow": {
+   "base": "Bedroom",
+   "props": [
+    [
+     "mirror",
+     0,
+     6.4,
+     0,
+     {
+      "name": "mirror",
+      "in_clear": true
+     }
+    ],
+    [
+     "glow",
+     0,
+     6.18,
+     0,
+     {
+      "name": "glow",
+      "in_clear": true
+     }
+    ]
+   ]
+  },
+  "ClassStar": {
+   "base": "Classroom",
+   "props": [
+    [
+     "star",
+     5.6,
+     0.8,
+     0,
+     {
+      "in_clear": true
+     }
+    ]
+   ]
+  },
+  "GymBall": {
+   "base": "Gym",
+   "props": [
+    [
+     "ball",
+     0.2,
+     -1.6,
+     0,
+     {
+      "in_clear": true
+     }
+    ]
+   ]
+  }
+ },
+ "shots": [
+  {
+   "text": "In my town, your reflection comes alive on your tenth birthday.",
+   "set": "Street",
+   "cam": "two",
+   "subject": "Leo",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Leo",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "wave",
+     "face": "grin",
+     "yaw": 20
+    },
+    {
+     "who": "LeoCopy",
+     "at": [
+      3.2,
+      -0.2
+     ],
+     "anim": "wave",
+     "face": "grin",
+     "yaw": -20
+    }
+   ],
+   "move": "push",
+   "t0": 0.0,
+   "t1": 3.04
+  },
+  {
+   "text": "It steps right out of the mirror. Most reflections are just copies.",
+   "set": "MyRoomGlow",
+   "cam": "ws",
+   "subject": "LeoCopy",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "LeoCopy",
+     "at": [
+      0.2,
+      4.6
+     ],
+     "walkTo": [
+      0.2,
+      0.6
+     ],
+     "anim": "walk",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "move": "drift",
+   "reframe": [
+    "ms"
+   ],
+   "t0": 3.04,
+   "t1": 6.32
+  },
+  {
+   "text": "Leo's copy does all his chores. They go everywhere side by side.",
+   "set": "Street",
+   "cam": "two",
+   "subject": "Leo",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Leo",
+     "at": [
+      -6,
+      -0.5
+     ],
+     "walkTo": [
+      -1.6,
+      -0.5
+     ],
+     "anim": "walk",
+     "face": "smile",
+     "yaw": 15
+    },
+    {
+     "who": "LeoCopy",
+     "at": [
+      -3.4,
+      -0.5
+     ],
+     "walkTo": [
+      1.6,
+      -0.5
+     ],
+     "anim": "walk",
+     "face": "smile",
+     "yaw": -15
+    }
+   ],
+   "move": "push",
+   "t0": 6.32,
+   "t1": 9.764
+  },
+  {
+   "text": "On my tenth birthday, I stood by the mirror. Mom brought a cake with ten candles.",
+   "set": "MyRoomCake",
+   "cam": "ws",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -2.4,
+      0.4
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 25
+    },
+    {
+     "who": "Mom",
+     "at": [
+      3.0,
+      0.2
+     ],
+     "anim": "cheer",
+     "face": "laugh",
+     "yaw": -30
+    }
+   ],
+   "move": "creep",
+   "cut": "fade",
+   "focus": "cake",
+   "reframe": [
+    "ins"
+   ],
+   "t0": 9.764,
+   "t1": 14.004
+  },
+  {
+   "text": "I blew them out. The mirror started to glow.",
+   "set": "MyRoomGlow",
+   "cam": "ws",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.6
+     ],
+     "anim": "shock",
+     "face": "shock",
+     "yaw": 180
+    }
+   ],
+   "move": "drift",
+   "reframe": false,
+   "cut": "cut",
+   "punchAt": [
+    1.3
+   ],
+   "t0": 14.004,
+   "t1": 16.564
+  },
+  {
+   "text": "Then he stepped out. He looked exactly like me.",
+   "set": "MyRoomGlow",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "scared",
+     "face": "shock",
+     "yaw": 30
+    },
+    {
+     "who": "Twin",
+     "at": [
+      0.4,
+      4.6
+     ],
+     "walkTo": [
+      3.2,
+      -0.2
+     ],
+     "anim": "walk",
+     "face": "smile",
+     "yaw": -30
+    }
+   ],
+   "move": "push",
+   "cut": "cut",
+   "t0": 16.564,
+   "t1": 19.124
+  },
+  {
+   "text": "But he didn't act like me. He smiled like he knew a secret.",
+   "set": "MyRoom",
+   "cam": "mcu",
+   "subject": "Twin",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Twin",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "smug",
+     "yaw": 0
+    }
+   ],
+   "move": "creep",
+   "cut": "cut",
+   "t0": 19.124,
+   "t1": 22.644
+  },
+  {
+   "text": "At breakfast, he told Mom a joke. She laughed so hard she cried.",
+   "set": "Kitchen",
+   "cam": "two",
+   "subject": "Twin",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Twin",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "talk",
+     "face": "grin",
+     "yaw": 30,
+     "talk": [
+      0,
+      1.8
+     ]
+    },
+    {
+     "who": "Mom",
+     "at": [
+      3.2,
+      -0.2
+     ],
+     "anim": "cheer",
+     "face": "laugh",
+     "yaw": -30
+    }
+   ],
+   "move": "drift",
+   "reframe": [
+    "mcu:Mom"
+   ],
+   "t0": 22.644,
+   "t1": 26.164
+  },
+  {
+   "text": "I tell her jokes every day. She never laughs like that.",
+   "set": "Kitchen",
+   "cam": "mcu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 0
+    }
+   ],
+   "move": "push",
+   "t0": 26.164,
+   "t1": 29.204
+  },
+  {
+   "text": "At school, he answered every question. The teacher gave him a gold star.",
+   "set": "ClassStar",
+   "cam": "two",
+   "subject": "Twin",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Twin",
+     "at": [
+      2.8,
+      -0.2
+     ],
+     "anim": "point",
+     "face": "grin",
+     "yaw": -10
+    },
+    {
+     "who": "Teacher",
+     "at": [
+      -2.4,
+      0.2
+     ],
+     "anim": "cheer",
+     "face": "smile",
+     "yaw": 30
+    }
+   ],
+   "move": "creep",
+   "t0": 29.204,
+   "t1": 32.724
+  },
+  {
+   "text": "I sat in the back. Nobody asked where I was.",
+   "set": "Classroom",
+   "cam": "high",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "sad",
+     "face": "worried",
+     "yaw": 0
+    }
+   ],
+   "move": "drift",
+   "t0": 32.724,
+   "t1": 35.524
+  },
+  {
+   "text": "At practice, he made every shot. Leo picked him first.",
+   "set": "Gym",
+   "cam": "low",
+   "subject": "Twin",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Twin",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "cheer",
+     "face": "laugh",
+     "yaw": 30
+    },
+    {
+     "who": "Leo",
+     "at": [
+      3.2,
+      -0.2
+     ],
+     "anim": "point",
+     "face": "grin",
+     "yaw": -30
+    }
+   ],
+   "move": "push",
+   "t0": 35.524,
+   "t1": 38.324
+  },
+  {
+   "text": "Nobody picked me at all. I just stood there and watched.",
+   "set": "Gym",
+   "cam": "mcu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "cross_arms",
+     "face": "sad",
+     "yaw": 0
+    }
+   ],
+   "move": "creep",
+   "t0": 38.324,
+   "t1": 41.364
+  },
+  {
+   "text": "Walking home, everyone waved at him. They walked right past me.",
+   "set": "Street",
+   "cam": "two",
+   "subject": "Twin",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Twin",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "wave",
+     "face": "grin",
+     "yaw": 30
+    },
+    {
+     "who": "Leo",
+     "at": [
+      3.2,
+      -0.2
+     ],
+     "anim": "wave",
+     "face": "smile",
+     "yaw": -30
+    }
+   ],
+   "move": "drift",
+   "unseen": [
+    "home"
+   ],
+   "t0": 41.364,
+   "t1": 44.404
+  },
+  {
+   "text": "That night, I looked in the mirror. Nobody looked back.",
+   "set": "MyRoom",
+   "cam": "ws",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      1.4
+     ],
+     "anim": "idle",
+     "face": "worried",
+     "yaw": 180
+    }
+   ],
+   "move": "push",
+   "reframe": false,
+   "punchAt": [
+    1.6
+   ],
+   "cut": "fade",
+   "t0": 44.404,
+   "t1": 47.204
+  },
+  {
+   "text": "Just an empty room behind the glass. Like I had already disappeared.",
+   "set": "MyRoom",
+   "cam": "ins",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -4.2,
+      0.4
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 20
+    }
+   ],
+   "move": "creep",
+   "focus": "mirror",
+   "unseen": [
+    "room"
+   ],
+   "cut": "cut",
+   "t0": 47.204,
+   "t1": 50.959
+  },
+  {
+   "text": "I found him in the hallway. I told him to go back.",
+   "set": "Hallway",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "angry",
+     "face": "angry",
+     "yaw": 30,
+     "talk": [
+      1.4,
+      9
+     ]
+    },
+    {
+     "who": "Twin",
+     "at": [
+      3.2,
+      -0.2
+     ],
+     "anim": "idle",
+     "face": "worried",
+     "yaw": -30
+    }
+   ],
+   "move": "drift",
+   "t0": 50.959,
+   "t1": 54.239
+  },
+  {
+   "text": "He didn't argue. He just nodded.",
+   "set": "Hallway",
+   "cam": "mcu",
+   "subject": "Twin",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Twin",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 0
+    }
+   ],
+   "move": "push",
+   "t0": 54.239,
+   "t1": 56.321
+  },
+  {
+   "text": "He walked to the mirror. For the first time, he looked scared.",
+   "set": "MyRoom",
+   "cam": "ws",
+   "subject": "Twin",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Twin",
+     "at": [
+      0.4,
+      -1.0
+     ],
+     "walkTo": [
+      0.4,
+      3.4
+     ],
+     "anim": "walk",
+     "face": "scared",
+     "yaw": 180
+    }
+   ],
+   "move": "creep",
+   "reframe": false,
+   "t0": 56.321,
+   "t1": 59.601
+  },
+  {
+   "text": "He said it was cold in there. Cold, and lonely, and so quiet.",
+   "set": "MyRoom",
+   "cam": "mcu",
+   "subject": "Twin",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Twin",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "scared",
+     "face": "scared",
+     "yaw": 0,
+     "talk": [
+      0,
+      99
+     ]
+    }
+   ],
+   "move": "drift",
+   "t0": 59.601,
+   "t1": 63.121
+  },
+  {
+   "text": "He watched me for ten years. Laughing with Mom. Playing with Leo.",
+   "set": "MyRoom",
+   "cam": "mcu",
+   "subject": "Twin",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Twin",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 0
+    }
+   ],
+   "move": "push",
+   "unseen": [
+    "mom",
+    "leo"
+   ],
+   "t0": 63.121,
+   "t1": 66.832
+  },
+  {
+   "text": "He just wanted one day of being seen.",
+   "set": "MyRoom",
+   "cam": "cu",
+   "subject": "Twin",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Twin",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 0
+    }
+   ],
+   "move": "push",
+   "t0": 66.832,
+   "t1": 69.152
+  },
+  {
+   "text": "I looked at the empty mirror. I knew exactly how that felt.",
+   "set": "MyRoom",
+   "cam": "ws",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "walkTo": [
+      0.2,
+      2.4
+     ],
+     "anim": "walk",
+     "face": "sad",
+     "yaw": 180
+    }
+   ],
+   "move": "push",
+   "reframe": false,
+   "punchAt": [
+    1.4
+   ],
+   "t0": 69.152,
+   "t1": 72.432
+  },
+  {
+   "text": "So I held out my hand. He took it.",
+   "set": "MyRoom",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -1.5,
+      0.2
+     ],
+     "anim": "point",
+     "face": "smile",
+     "yaw": 40
+    },
+    {
+     "who": "Twin",
+     "at": [
+      1.6,
+      0.2
+     ],
+     "anim": "point",
+     "face": "smile",
+     "yaw": -40
+    }
+   ],
+   "move": "push",
+   "t0": 72.432,
+   "t1": 74.992
+  },
+  {
+   "text": "Now we play on the same team. He always passes me the ball.",
+   "set": "GymBall",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "cheer",
+     "face": "laugh",
+     "yaw": 30
+    },
+    {
+     "who": "Twin",
+     "at": [
+      3.2,
+      -0.2
+     ],
+     "anim": "point",
+     "face": "grin",
+     "yaw": -30
+    }
+   ],
+   "move": "creep",
+   "cut": "whip",
+   "t0": 74.992,
+   "t1": 78.512
+  },
+  {
+   "text": "Mom laughs at both of our jokes. Even the bad ones.",
+   "set": "Kitchen",
+   "cam": "two",
+   "subject": "Mom",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Mom",
+     "at": [
+      0.2,
+      0.3
+     ],
+     "anim": "cheer",
+     "face": "laugh",
+     "yaw": 0
+    },
+    {
+     "who": "Me",
+     "at": [
+      -3.0,
+      -0.3
+     ],
+     "anim": "idle",
+     "face": "grin",
+     "yaw": 30
+    },
+    {
+     "who": "Twin",
+     "at": [
+      3.2,
+      -0.2
+     ],
+     "anim": "idle",
+     "face": "grin",
+     "yaw": -30
+    }
+   ],
+   "move": "drift",
+   "t0": 78.512,
+   "t1": 81.552
+  },
+  {
+   "text": "Everyone in my town gets a reflection. Most of them get a copy.",
+   "set": "Street",
+   "cam": "ws",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Leo",
+     "at": [
+      -5.2,
+      0.6
+     ],
+     "anim": "wave",
+     "face": "smile",
+     "yaw": 20
+    },
+    {
+     "who": "LeoCopy",
+     "at": [
+      -2.0,
+      0.6
+     ],
+     "anim": "wave",
+     "face": "smile",
+     "yaw": 10
+    },
+    {
+     "who": "Me",
+     "at": [
+      1.6,
+      -0.4
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": -10
+    },
+    {
+     "who": "Twin",
+     "at": [
+      4.6,
+      -0.4
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": -20
+    }
+   ],
+   "move": "push",
+   "gestures": false,
+   "t0": 81.552,
+   "t1": 85.072
+  },
+  {
+   "text": "I got a brother.",
+   "set": "MyRoom",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -1.4,
+      -0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 15
+    },
+    {
+     "who": "Twin",
+     "at": [
+      1.6,
+      -0.2
+     ],
+     "anim": "cheer",
+     "face": "grin",
+     "yaw": -25
+    }
+   ],
+   "move": "push",
+   "cut": "hard",
+   "punchAt": [
+    0.7
+   ],
+   "t0": 85.072,
+   "t1": 88.072
+  }
+ ]
+}

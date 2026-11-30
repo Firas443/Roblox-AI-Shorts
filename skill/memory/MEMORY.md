@@ -1,0 +1,7 @@
+- [Voice: Brian viral male](voice-brian-viral-male.md) — always narrate shorts with Brian (viral_male / en-US-BrianNeural)
+- [PC + GPU setup](pc-setup-gpu.md) — RTX 4070 off in Eco mode; Blender 4.3; Blox venv Python 3.12
+- [Video style reference](video-style-reference.md) — user's target style; kit/STYLE.md; whip-pans, 1-word yellow captions
+- [80-120 s videos, no branding](video-length-no-branding.md) — default long form; never Beta Version branding
+- [Pacing, framing + review](video-pacing-review.md) — 3-5 s close shots, rare varied quiet transitions; always run review, 0 must-fix
+- [Ask before building assets](ask-before-building-assets.md) — missing pose/face/item/place/character (even non-Roblox creatures) -> ask user first
+- [Fast turnaround](blox-fast-turnaround.md) — ~30-45 min per video: preview step, one full render, no repeated compiles

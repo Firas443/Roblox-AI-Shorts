@@ -1,0 +1,946 @@
+{
+ "dur": 24.101,
+ "voice": "viral_male",
+ "keys": [
+  "dark",
+  "brightest",
+  "forgot",
+  "Sam",
+  "dad",
+  "flickering",
+  "lit"
+ ],
+ "music": [
+  [
+   0,
+   "suspense"
+  ],
+  [
+   0.28,
+   "warm"
+  ],
+  [
+   0.45,
+   "suspense"
+  ],
+  [
+   0.62,
+   "sad"
+  ]
+ ],
+ "cast": {
+  "Me": {
+   "skin": [
+    0.96,
+    0.8,
+    0.62
+   ],
+   "shirt": [
+    0.2,
+    0.45,
+    0.85
+   ],
+   "pants": [
+    0.18,
+    0.2,
+    0.3
+   ],
+   "shoes": [
+    0.15,
+    0.15,
+    0.18
+   ],
+   "hair": "short",
+   "hair_color": [
+    0.32,
+    0.18,
+    0.08
+   ],
+   "height": 0.82
+  },
+  "Grandpa": {
+   "skin": [
+    0.95,
+    0.78,
+    0.62
+   ],
+   "shirt": [
+    0.55,
+    0.38,
+    0.28
+   ],
+   "pants": [
+    0.3,
+    0.27,
+    0.24
+   ],
+   "shoes": [
+    0.2,
+    0.15,
+    0.12
+   ],
+   "hair": "grey_old",
+   "hair_color": [
+    0.88,
+    0.88,
+    0.86
+   ],
+   "extras": [
+    "glasses",
+    "cardigan"
+   ],
+   "inner_color": [
+    0.92,
+    0.9,
+    0.84
+   ],
+   "sleeves": "long",
+   "height": 1.0
+  }
+ },
+ "things": {
+  "lamp_on": [
+   [
+    "tube",
+    "#2c2c33",
+    0.13,
+    4.2,
+    [
+     0,
+     0,
+     2.1
+    ],
+    {
+     "metal": true
+    }
+   ],
+   [
+    "block",
+    "#24242a",
+    [
+     1.0,
+     1.0,
+     0.16
+    ],
+    [
+     0,
+     0,
+     4.25
+    ]
+   ],
+   [
+    "block",
+    "#ffd36a",
+    [
+     0.78,
+     0.78,
+     0.95
+    ],
+    [
+     0,
+     0,
+     4.82
+    ],
+    {
+     "glow": 5
+    }
+   ],
+   [
+    "cone",
+    "#24242a",
+    0.72,
+    0.55,
+    [
+     0,
+     0,
+     5.57
+    ]
+   ],
+   [
+    "block",
+    "#24242a",
+    [
+     0.7,
+     0.7,
+     0.3
+    ],
+    [
+     0,
+     0,
+     0.15
+    ]
+   ]
+  ],
+  "lamp_dim": [
+   [
+    "tube",
+    "#2c2c33",
+    0.13,
+    4.2,
+    [
+     0,
+     0,
+     2.1
+    ],
+    {
+     "metal": true
+    }
+   ],
+   [
+    "block",
+    "#24242a",
+    [
+     1.0,
+     1.0,
+     0.16
+    ],
+    [
+     0,
+     0,
+     4.25
+    ]
+   ],
+   [
+    "block",
+    "#b8904a",
+    [
+     0.78,
+     0.78,
+     0.95
+    ],
+    [
+     0,
+     0,
+     4.82
+    ],
+    {
+     "glow": 1
+    }
+   ],
+   [
+    "cone",
+    "#24242a",
+    0.72,
+    0.55,
+    [
+     0,
+     0,
+     5.57
+    ]
+   ],
+   [
+    "block",
+    "#24242a",
+    [
+     0.7,
+     0.7,
+     0.3
+    ],
+    [
+     0,
+     0,
+     0.15
+    ]
+   ]
+  ],
+  "lamp_off": [
+   [
+    "tube",
+    "#2c2c33",
+    0.13,
+    4.2,
+    [
+     0,
+     0,
+     2.1
+    ],
+    {
+     "metal": true
+    }
+   ],
+   [
+    "block",
+    "#24242a",
+    [
+     1.0,
+     1.0,
+     0.16
+    ],
+    [
+     0,
+     0,
+     4.25
+    ]
+   ],
+   [
+    "block",
+    "#4a4b52",
+    [
+     0.78,
+     0.78,
+     0.95
+    ],
+    [
+     0,
+     0,
+     4.82
+    ],
+    {
+     "glow": 0
+    }
+   ],
+   [
+    "cone",
+    "#24242a",
+    0.72,
+    0.55,
+    [
+     0,
+     0,
+     5.57
+    ]
+   ],
+   [
+    "block",
+    "#24242a",
+    [
+     0.7,
+     0.7,
+     0.3
+    ],
+    [
+     0,
+     0,
+     0.15
+    ]
+   ]
+  ]
+ },
+ "places": {
+  "LampStreet": {
+   "kind": "outdoor",
+   "ground": "pavers",
+   "backdrop": "houses",
+   "props": [
+    [
+     "lamp_on",
+     -12,
+     6.5,
+     0
+    ],
+    [
+     "lamp_on",
+     -8,
+     7,
+     0
+    ],
+    [
+     "lamp_off",
+     -4.5,
+     7,
+     0,
+     {
+      "name": "dark_lamp"
+     }
+    ],
+    [
+     "lamp_on",
+     0,
+     7,
+     0
+    ],
+    [
+     "lamp_on",
+     8,
+     7,
+     0
+    ],
+    [
+     "lamp_on",
+     12,
+     6.5,
+     0
+    ],
+    [
+     "lamp_on",
+     4,
+     4.6,
+     0,
+     {
+      "name": "gpa_lamp",
+      "s": 1.15
+     }
+    ],
+    [
+     "lamp_dim",
+     -9.5,
+     2.5,
+     0,
+     {
+      "name": "my_lamp"
+     }
+    ],
+    [
+     "bench",
+     10.5,
+     1,
+     -90
+    ],
+    [
+     "bush",
+     -12.5,
+     -2,
+     0
+    ],
+    [
+     "bush",
+     12.5,
+     4,
+     0
+    ]
+   ]
+  },
+  "GrandpaRoom": {
+   "wall": "#7a5a40",
+   "lower": "#4a3426",
+   "floor": "wood",
+   "light": "warm",
+   "windows": [
+    -6
+   ],
+   "props": [
+    [
+     "sofa",
+     1,
+     6.6,
+     0,
+     {
+      "color": "#7a2f2f"
+     }
+    ],
+    [
+     "armchair",
+     -11,
+     0,
+     90,
+     {
+      "color": "#5a4a8a"
+     }
+    ],
+    [
+     "floor_lamp",
+     -11.5,
+     3.5,
+     0
+    ],
+    [
+     "bookshelf",
+     10,
+     6.9,
+     0
+    ],
+    [
+     "coffee_table",
+     1,
+     4.2,
+     0
+    ],
+    [
+     "picture",
+     -3,
+     7.9,
+     0,
+     {
+      "z": 6.2
+     }
+    ],
+    [
+     "picture",
+     5,
+     7.9,
+     0,
+     {
+      "z": 6.6,
+      "color": "#3a6a8a"
+     }
+    ],
+    [
+     "clock",
+     9.8,
+     7.9,
+     0,
+     {
+      "z": 8.2
+     }
+    ],
+    [
+     "rug",
+     0,
+     0,
+     0,
+     {
+      "color": "#8a5a3a",
+      "w": 11,
+      "d": 7
+     }
+    ],
+    [
+     "plant",
+     12,
+     2,
+     0
+    ]
+   ]
+  }
+ },
+ "shots": [
+  {
+   "text": "In our town, everyone gets a lamp.",
+   "set": "LampStreet",
+   "cam": "ews",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.68,
+    0.68
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -6.5,
+      -0.6
+     ],
+     "walkTo": [
+      -2.6,
+      0.2
+     ],
+     "anim": "walk",
+     "face": "neutral",
+     "yaw": 90
+    }
+   ],
+   "move": "reveal_push",
+   "t0": 0.0,
+   "t1": 1.75
+  },
+  {
+   "text": "It burns as long as someone remembers you.",
+   "set": "LampStreet",
+   "cam": "ins",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.68,
+    0.68
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -2.6,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "neutral",
+     "yaw": 40
+    }
+   ],
+   "move": "push",
+   "focus": "gpa_lamp",
+   "t0": 1.75,
+   "t1": 3.7
+  },
+  {
+   "text": "Forget a person, and their lamp goes dark.",
+   "set": "LampStreet",
+   "cam": "ins",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.68,
+    0.68
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -2.6,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "worried",
+     "yaw": 40
+    }
+   ],
+   "move": "drift",
+   "focus": "dark_lamp",
+   "t0": 3.7,
+   "t1": 5.863
+  },
+  {
+   "text": "Grandpa's lamp is the brightest on our street.",
+   "set": "LampStreet",
+   "cam": "worm",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.68,
+    0.68
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -2.6,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 35,
+     "look": [
+      0.4,
+      0.5
+     ]
+    }
+   ],
+   "move": "creep",
+   "aimUp": true,
+   "t0": 5.863,
+   "t1": 7.881
+  },
+  {
+   "text": "He tells the same three stories every night.",
+   "set": "GrandpaRoom",
+   "cam": "two",
+   "subject": "Grandpa",
+   "mood": "night",
+   "moodx": [
+    0.55,
+    0.55
+   ],
+   "actors": [
+    {
+     "who": "Grandpa",
+     "at": [
+      2.4,
+      0.3
+     ],
+     "anim": "talk",
+     "face": "smile",
+     "talk": [
+      0,
+      99
+     ],
+     "yaw": -35
+    },
+    {
+     "who": "Me",
+     "at": [
+      -2.0,
+      -0.6
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 35
+    }
+   ],
+   "move": "creep",
+   "t0": 7.881,
+   "t1": 9.886
+  },
+  {
+   "text": "I know them all by heart.",
+   "set": "GrandpaRoom",
+   "cam": "ecu",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.55,
+    0.55
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -2.0,
+      -0.6
+     ],
+     "anim": "idle",
+     "face": "grin",
+     "yaw": 20
+    }
+   ],
+   "move": "creep",
+   "t0": 9.886,
+   "t1": 11.436
+  },
+  {
+   "text": "Tonight, he forgot my name.",
+   "set": "GrandpaRoom",
+   "cam": "cu",
+   "subject": "Grandpa",
+   "mood": "night",
+   "moodx": [
+    0.55,
+    0.55
+   ],
+   "actors": [
+    {
+     "who": "Grandpa",
+     "at": [
+      2.4,
+      0.3
+     ],
+     "anim": "think",
+     "face": "think",
+     "yaw": -25
+    },
+    {
+     "who": "Me",
+     "at": [
+      -2.0,
+      -0.6
+     ],
+     "anim": "idle",
+     "face": "worried",
+     "yaw": 35
+    }
+   ],
+   "move": "creep",
+   "cut": "hard",
+   "sfx": [
+    "heartbeat@0.2"
+   ],
+   "t0": 11.436,
+   "t1": 12.864
+  },
+  {
+   "text": "He smiled anyway, and called me Sam.",
+   "set": "GrandpaRoom",
+   "cam": "mcu",
+   "subject": "Grandpa",
+   "mood": "night",
+   "moodx": [
+    0.55,
+    0.55
+   ],
+   "actors": [
+    {
+     "who": "Grandpa",
+     "at": [
+      2.4,
+      0.3
+     ],
+     "anim": "talk",
+     "face": "smile",
+     "talk": [
+      0,
+      99
+     ],
+     "yaw": -25
+    },
+    {
+     "who": "Me",
+     "at": [
+      -2.0,
+      -0.6
+     ],
+     "anim": "idle",
+     "face": "worried",
+     "yaw": 35
+    }
+   ],
+   "move": "creep",
+   "side": -1,
+   "t0": 12.864,
+   "t1": 14.759
+  },
+  {
+   "text": "Sam was my dad.",
+   "set": "GrandpaRoom",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.55,
+    0.55
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -2.0,
+      -0.6
+     ],
+     "anim": "idle",
+     "face": "sad",
+     "yaw": 15,
+     "look": [
+      0,
+      -0.4
+     ]
+    }
+   ],
+   "move": "creep",
+   "cut": "hard",
+   "t0": 14.759,
+   "t1": 15.959
+  },
+  {
+   "text": "I ran outside to check his lamp.",
+   "set": "LampStreet",
+   "cam": "ws",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.68,
+    0.68
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -6,
+      -1.5
+     ],
+     "walkTo": [
+      0.5,
+      0.5
+     ],
+     "anim": "run",
+     "face": "scared",
+     "yaw": 60
+    }
+   ],
+   "move": "drift",
+   "t0": 15.959,
+   "t1": 17.709
+  },
+  {
+   "text": "It was still bright.",
+   "set": "LampStreet",
+   "cam": "ins",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.68,
+    0.68
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.5,
+      0.5
+     ],
+     "anim": "idle",
+     "face": "worried",
+     "yaw": 40
+    }
+   ],
+   "move": "push",
+   "focus": "gpa_lamp",
+   "t0": 17.709,
+   "t1": 18.909
+  },
+  {
+   "text": "Mine was flickering.",
+   "set": "LampStreet",
+   "cam": "ins",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.68,
+    0.68
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.5,
+      0.5
+     ],
+     "anim": "idle",
+     "face": "shock",
+     "yaw": -60
+    }
+   ],
+   "move": "crash_in",
+   "focus": "my_lamp",
+   "cut": "hard",
+   "t0": 18.909,
+   "t1": 20.109
+  },
+  {
+   "text": "So I sat with him and told his stories back.",
+   "set": "GrandpaRoom",
+   "cam": "high",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.55,
+    0.55
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -2.0,
+      -0.6
+     ],
+     "anim": "talk",
+     "face": "sad",
+     "talk": [
+      0,
+      99
+     ],
+     "yaw": 35
+    },
+    {
+     "who": "Grandpa",
+     "at": [
+      2.4,
+      0.3
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": -35
+    }
+   ],
+   "move": "creep",
+   "t0": 20.109,
+   "t1": 22.459
+  },
+  {
+   "text": "Keep my lamp lit, Grandpa.",
+   "set": "GrandpaRoom",
+   "cam": "ecu",
+   "subject": "Me",
+   "mood": "night",
+   "moodx": [
+    0.55,
+    0.55
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -2.0,
+      -0.6
+     ],
+     "anim": "idle",
+     "face": "sad",
+     "talk": [
+      0,
+      99
+     ],
+     "yaw": 20
+    }
+   ],
+   "move": "creep",
+   "t0": 22.459,
+   "t1": 24.101
+  }
+ ]
+}

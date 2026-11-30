@@ -1,0 +1,807 @@
+{
+ "dur": 14.0,
+ "cast": {
+  "gamer_kid": {
+   "preset": "gamer_kid"
+  },
+  "sporty_kid": {
+   "preset": "sporty_kid"
+  },
+  "nerd_kid": {
+   "preset": "nerd_kid"
+  },
+  "sunny_girl": {
+   "preset": "sunny_girl"
+  },
+  "quiet_girl": {
+   "preset": "quiet_girl"
+  },
+  "bully_kid": {
+   "preset": "bully_kid"
+  },
+  "rich_kid": {
+   "preset": "rich_kid"
+  },
+  "skater_kid": {
+   "preset": "skater_kid"
+  },
+  "artist_girl": {
+   "preset": "artist_girl"
+  },
+  "twin_a": {
+   "preset": "twin_a"
+  },
+  "twin_b": {
+   "preset": "twin_b"
+  },
+  "new_kid": {
+   "preset": "new_kid"
+  },
+  "little_sis": {
+   "preset": "little_sis"
+  },
+  "little_bro": {
+   "preset": "little_bro"
+  },
+  "baby": {
+   "preset": "baby"
+  },
+  "ghost_kid": {
+   "preset": "ghost_kid"
+  },
+  "teen_girl": {
+   "preset": "teen_girl"
+  },
+  "teen_boy": {
+   "preset": "teen_boy"
+  },
+  "punk_teen": {
+   "preset": "punk_teen"
+  },
+  "band_teen": {
+   "preset": "band_teen"
+  },
+  "mom": {
+   "preset": "mom"
+  },
+  "mom_b": {
+   "preset": "mom_b"
+  },
+  "dad": {
+   "preset": "dad"
+  },
+  "dad_b": {
+   "preset": "dad_b"
+  },
+  "teacher": {
+   "preset": "teacher"
+  },
+  "principal": {
+   "preset": "principal"
+  },
+  "coach": {
+   "preset": "coach"
+  },
+  "chef": {
+   "preset": "chef"
+  },
+  "scientist": {
+   "preset": "scientist"
+  },
+  "doctor": {
+   "preset": "doctor"
+  },
+  "police": {
+   "preset": "police"
+  },
+  "mailman": {
+   "preset": "mailman"
+  },
+  "shopkeeper": {
+   "preset": "shopkeeper"
+  },
+  "businessman": {
+   "preset": "businessman"
+  },
+  "farmer": {
+   "preset": "farmer"
+  },
+  "grandma": {
+   "preset": "grandma"
+  },
+  "grandpa": {
+   "preset": "grandpa"
+  },
+  "old_neighbor": {
+   "preset": "old_neighbor"
+  },
+  "king": {
+   "preset": "king"
+  },
+  "princess": {
+   "preset": "princess"
+  },
+  "magician": {
+   "preset": "magician"
+  },
+  "party_kid": {
+   "preset": "party_kid"
+  }
+ },
+ "shots": [
+  {
+   "text": "[gamer_kid, sporty_kid, nerd_kid]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "gamer_kid",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "gamer_kid",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "sporty_kid",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "nerd_kid",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 0.0,
+   "t1": 1.0
+  },
+  {
+   "text": "[sunny_girl, quiet_girl, bully_kid]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "sunny_girl",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "sunny_girl",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "quiet_girl",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "bully_kid",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 1.0,
+   "t1": 2.0
+  },
+  {
+   "text": "[rich_kid, skater_kid, artist_girl]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "rich_kid",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "rich_kid",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "skater_kid",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "artist_girl",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 2.0,
+   "t1": 3.0
+  },
+  {
+   "text": "[twin_a, twin_b, new_kid]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "twin_a",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "twin_a",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "twin_b",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "new_kid",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 3.0,
+   "t1": 4.0
+  },
+  {
+   "text": "[little_sis, little_bro, baby]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "little_sis",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "little_sis",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "little_bro",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "baby",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 4.0,
+   "t1": 5.0
+  },
+  {
+   "text": "[ghost_kid, teen_girl, teen_boy]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "ghost_kid",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "ghost_kid",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "teen_girl",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "teen_boy",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 5.0,
+   "t1": 6.0
+  },
+  {
+   "text": "[punk_teen, band_teen, mom]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "punk_teen",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "punk_teen",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "band_teen",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "mom",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 6.0,
+   "t1": 7.0
+  },
+  {
+   "text": "[mom_b, dad, dad_b]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "mom_b",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "mom_b",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "dad",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "dad_b",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 7.0,
+   "t1": 8.0
+  },
+  {
+   "text": "[teacher, principal, coach]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "teacher",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "teacher",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "principal",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "coach",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 8.0,
+   "t1": 9.0
+  },
+  {
+   "text": "[chef, scientist, doctor]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "chef",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "chef",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "scientist",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "doctor",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 9.0,
+   "t1": 10.0
+  },
+  {
+   "text": "[police, mailman, shopkeeper]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "police",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "police",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "mailman",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "shopkeeper",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 10.0,
+   "t1": 11.0
+  },
+  {
+   "text": "[businessman, farmer, grandma]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "businessman",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "businessman",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "farmer",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "grandma",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 11.0,
+   "t1": 12.0
+  },
+  {
+   "text": "[grandpa, old_neighbor, king]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "grandpa",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "grandpa",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "old_neighbor",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "king",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 12.0,
+   "t1": 13.0
+  },
+  {
+   "text": "[princess, magician, party_kid]",
+   "set": "Park",
+   "cam": "two",
+   "subject": "princess",
+   "mood": "sunny",
+   "moodx": [
+    1,
+    1
+   ],
+   "move": "lock",
+   "gestures": false,
+   "reframe": false,
+   "actors": [
+    {
+     "who": "princess",
+     "at": [
+      -3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "magician",
+     "at": [
+      0.0,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    },
+    {
+     "who": "party_kid",
+     "at": [
+      3.4,
+      0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 0
+    }
+   ],
+   "t0": 13.0,
+   "t1": 14.0
+  }
+ ],
+ "whip": false,
+ "ambience": false
+}

@@ -1,0 +1,3221 @@
+{
+ "dur": 85.892,
+ "voice": "viral_male",
+ "keys": [
+  "weather",
+  "storms",
+  "job",
+  "sky",
+  "shouting",
+  "lightning",
+  "burnt",
+  "sunbeam",
+  "ours"
+ ],
+ "music": [
+  [
+   0,
+   "playful"
+  ],
+  [
+   0.17,
+   "warm"
+  ],
+  [
+   0.3,
+   "suspense"
+  ],
+  [
+   0.55,
+   "dark"
+  ],
+  [
+   0.75,
+   "sad"
+  ],
+  [
+   0.88,
+   "warm"
+  ]
+ ],
+ "cast": {
+  "Me": {
+   "skin": [
+    0.96,
+    0.8,
+    0.62
+   ],
+   "shirt": [
+    0.95,
+    0.55,
+    0.15
+   ],
+   "pants": [
+    0.2,
+    0.25,
+    0.45
+   ],
+   "hair": "short",
+   "hair_color": [
+    0.3,
+    0.17,
+    0.08
+   ],
+   "height": 0.82
+  },
+  "Mia": {
+   "skin": [
+    0.96,
+    0.8,
+    0.62
+   ],
+   "shirt": [
+    1.0,
+    0.6,
+    0.75
+   ],
+   "pants": [
+    0.35,
+    0.3,
+    0.6
+   ],
+   "hair": "pigtails",
+   "hair_color": [
+    0.3,
+    0.17,
+    0.08
+   ],
+   "cap_color": [
+    1.0,
+    0.85,
+    0.2
+   ],
+   "height": 0.68
+  },
+  "Mom": {
+   "skin": [
+    0.96,
+    0.8,
+    0.62
+   ],
+   "shirt": [
+    0.3,
+    0.65,
+    0.55
+   ],
+   "pants": [
+    0.25,
+    0.22,
+    0.3
+   ],
+   "hair": "long",
+   "hair_color": [
+    0.35,
+    0.2,
+    0.1
+   ],
+   "height": 0.97
+  },
+  "Dad": {
+   "skin": [
+    0.96,
+    0.8,
+    0.62
+   ],
+   "shirt": [
+    0.25,
+    0.4,
+    0.75
+   ],
+   "pants": [
+    0.2,
+    0.2,
+    0.22
+   ],
+   "hair": "short",
+   "hair_color": [
+    0.15,
+    0.1,
+    0.06
+   ],
+   "extras": [
+    "collar"
+   ],
+   "height": 1.05
+  },
+  "Parker": {
+   "skin": [
+    0.6,
+    0.4,
+    0.28
+   ],
+   "shirt": [
+    0.95,
+    0.85,
+    0.2
+   ],
+   "pants": [
+    0.2,
+    0.3,
+    0.6
+   ],
+   "hair": "cap",
+   "hair_color": [
+    0.1,
+    0.08,
+    0.06
+   ],
+   "cap_color": [
+    0.9,
+    0.25,
+    0.2
+   ]
+  },
+  "MrsLee": {
+   "skin": [
+    0.95,
+    0.82,
+    0.68
+   ],
+   "shirt": [
+    0.65,
+    0.4,
+    0.7
+   ],
+   "pants": [
+    0.3,
+    0.28,
+    0.35
+   ],
+   "hair": "bun",
+   "hair_color": [
+    0.82,
+    0.82,
+    0.84
+   ],
+   "extras": [
+    "glasses",
+    "cardigan"
+   ],
+   "sleeves": "long",
+   "height": 0.92
+  },
+  "Grump": {
+   "skin": [
+    0.9,
+    0.72,
+    0.58
+   ],
+   "shirt": [
+    0.4,
+    0.42,
+    0.45
+   ],
+   "pants": [
+    0.2,
+    0.2,
+    0.22
+   ],
+   "hair": "bald"
+  }
+ },
+ "things": {
+  "mailbox": [
+   [
+    "tube",
+    "#5a4a3a",
+    0.12,
+    2.6,
+    [
+     0,
+     0,
+     1.3
+    ]
+   ],
+   [
+    "block",
+    "#c8453a",
+    [
+     0.9,
+     1.4,
+     0.8
+    ],
+    [
+     0,
+     0,
+     2.9
+    ],
+    {
+     "main": true
+    }
+   ],
+   [
+    "block",
+    "#e8c23a",
+    [
+     0.08,
+     0.5,
+     0.35
+    ],
+    [
+     0.5,
+     0.3,
+     3.2
+    ]
+   ]
+  ],
+  "breakfast": [
+   [
+    "block",
+    "#8a5a3a",
+    [
+     3.6,
+     2.2,
+     0.25
+    ],
+    [
+     0,
+     0,
+     2.5
+    ]
+   ],
+   [
+    "block",
+    "#6a4430",
+    [
+     0.3,
+     0.3,
+     2.4
+    ],
+    [
+     -1.5,
+     -0.8,
+     1.2
+    ]
+   ],
+   [
+    "block",
+    "#6a4430",
+    [
+     0.3,
+     0.3,
+     2.4
+    ],
+    [
+     1.5,
+     -0.8,
+     1.2
+    ]
+   ],
+   [
+    "block",
+    "#6a4430",
+    [
+     0.3,
+     0.3,
+     2.4
+    ],
+    [
+     -1.5,
+     0.8,
+     1.2
+    ]
+   ],
+   [
+    "block",
+    "#6a4430",
+    [
+     0.3,
+     0.3,
+     2.4
+    ],
+    [
+     1.5,
+     0.8,
+     1.2
+    ]
+   ],
+   [
+    "tube",
+    "#f2f2f0",
+    0.6,
+    0.08,
+    [
+     0,
+     -0.2,
+     2.67
+    ]
+   ],
+   [
+    "tube",
+    "#5a3418",
+    0.45,
+    0.12,
+    [
+     0,
+     -0.2,
+     2.77
+    ]
+   ],
+   [
+    "tube",
+    "#4a2a12",
+    0.43,
+    0.12,
+    [
+     0,
+     -0.2,
+     2.9
+    ]
+   ],
+   [
+    "tube",
+    "#5a3418",
+    0.41,
+    0.12,
+    [
+     0,
+     -0.2,
+     3.03
+    ]
+   ],
+   [
+    "block",
+    "#ffe27a",
+    [
+     0.25,
+     0.25,
+     0.1
+    ],
+    [
+     0,
+     -0.2,
+     3.13
+    ]
+   ]
+  ],
+  "sunbeam": [
+   [
+    "block",
+    "#fff1a0",
+    [
+     0.9,
+     0.9,
+     16
+    ],
+    [
+     0,
+     0,
+     10.5
+    ],
+    {
+     "glow": 5,
+     "tilt": [
+      0,
+      14,
+      0
+     ]
+    }
+   ]
+  ],
+  "sun": [
+   [
+    "ball",
+    "#ffd84a",
+    2.0,
+    [
+     0,
+     0,
+     15
+    ],
+    {
+     "glow": 5
+    }
+   ]
+  ],
+  "umbrella": [
+   [
+    "tube",
+    "#3a3a3a",
+    0.08,
+    3.4,
+    [
+     0,
+     0,
+     1.7
+    ]
+   ],
+   [
+    "cone",
+    "#d8343a",
+    1.9,
+    0.9,
+    [
+     0,
+     0,
+     3.75
+    ],
+    {
+     "main": true
+    }
+   ]
+  ],
+  "lawn": [
+   [
+    "block",
+    "#5cbf4a",
+    [
+     8.5,
+     4.4,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.07
+    ]
+   ]
+  ],
+  "blanket": [
+   [
+    "block",
+    "#6a8ad8",
+    [
+     2.8,
+     2.4,
+     0.25
+    ],
+    [
+     0,
+     0,
+     3.5
+    ]
+   ],
+   [
+    "block",
+    "#6a8ad8",
+    [
+     0.22,
+     2.4,
+     3.4
+    ],
+    [
+     1.4,
+     0,
+     1.75
+    ]
+   ],
+   [
+    "block",
+    "#6a8ad8",
+    [
+     0.22,
+     2.4,
+     3.4
+    ],
+    [
+     -1.4,
+     0,
+     1.75
+    ]
+   ]
+  ],
+  "rainbow": [
+   [
+    "block",
+    "#e8403a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     7.0,
+     0,
+     6.0
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#e8403a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     6.47,
+     0,
+     8.68
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      68,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#e8403a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     4.95,
+     0,
+     10.95
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      45,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#e8403a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     2.68,
+     0,
+     12.47
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      22,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#e8403a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -0.0,
+     0,
+     13.0
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#e8403a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -2.68,
+     0,
+     12.47
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -22,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#e8403a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -4.95,
+     0,
+     10.95
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -45,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#e8403a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -6.47,
+     0,
+     8.68
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -68,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#e8403a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -7.0,
+     0,
+     6.0
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -90,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#f4c23a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     6.1,
+     0,
+     6.0
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#f4c23a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     5.64,
+     0,
+     8.33
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      68,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#f4c23a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     4.31,
+     0,
+     10.31
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      45,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#f4c23a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     2.33,
+     0,
+     11.64
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      22,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#f4c23a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -0.0,
+     0,
+     12.1
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#f4c23a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -2.33,
+     0,
+     11.64
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -22,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#f4c23a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -4.31,
+     0,
+     10.31
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -45,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#f4c23a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -5.64,
+     0,
+     8.33
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -68,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#f4c23a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -6.1,
+     0,
+     6.0
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -90,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#4ab04a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     5.2,
+     0,
+     6.0
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#4ab04a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     4.8,
+     0,
+     7.99
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      68,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#4ab04a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     3.68,
+     0,
+     9.68
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      45,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#4ab04a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     1.99,
+     0,
+     10.8
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      22,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#4ab04a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -0.0,
+     0,
+     11.2
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#4ab04a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -1.99,
+     0,
+     10.8
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -22,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#4ab04a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -3.68,
+     0,
+     9.68
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -45,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#4ab04a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -4.8,
+     0,
+     7.99
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -68,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#4ab04a",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -5.2,
+     0,
+     6.0
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -90,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#3a7ae8",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     4.3,
+     0,
+     6.0
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      90,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#3a7ae8",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     3.97,
+     0,
+     7.65
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      68,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#3a7ae8",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     3.04,
+     0,
+     9.04
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      45,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#3a7ae8",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     1.65,
+     0,
+     9.97
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      22,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#3a7ae8",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -0.0,
+     0,
+     10.3
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#3a7ae8",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -1.65,
+     0,
+     9.97
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -22,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#3a7ae8",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -3.04,
+     0,
+     9.04
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -45,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#3a7ae8",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -3.97,
+     0,
+     7.65
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -68,
+      0
+     ]
+    }
+   ],
+   [
+    "block",
+    "#3a7ae8",
+    [
+     1.6,
+     0.4,
+     0.9
+    ],
+    [
+     -4.3,
+     0,
+     6.0
+    ],
+    {
+     "glow": 1.5,
+     "tilt": [
+      0,
+      -90,
+      0
+     ]
+    }
+   ]
+  ]
+ },
+ "places": {
+  "WeatherStreet": {
+   "kind": "outdoor",
+   "ground": "pavers",
+   "backdrop": "houses",
+   "props": [
+    [
+     "house",
+     -9,
+     13,
+     0,
+     {
+      "color": "#f2c46a",
+      "w": 9
+     }
+    ],
+    [
+     "house",
+     6,
+     13,
+     0,
+     {
+      "color": "#8ac6e8",
+      "w": 9
+     }
+    ],
+    [
+     "fence",
+     -9,
+     7.6,
+     0,
+     {
+      "w": 8,
+      "color": "#f4f4f0"
+     }
+    ],
+    [
+     "fence",
+     6,
+     7.6,
+     0,
+     {
+      "w": 8,
+      "color": "#f4f4f0"
+     }
+    ],
+    [
+     "mailbox",
+     9.5,
+     3.2,
+     0,
+     {
+      "name": "mailbox",
+      "in_clear": true
+     }
+    ],
+    [
+     "tree",
+     -13,
+     3,
+     0
+    ],
+    [
+     "tree",
+     13,
+     -3,
+     0
+    ],
+    [
+     "bush",
+     -12,
+     -4,
+     0
+    ],
+    [
+     "bench",
+     -11,
+     0,
+     90
+    ],
+    [
+     "lawn",
+     -9,
+     10.2,
+     0
+    ],
+    [
+     "lawn",
+     6,
+     10.2,
+     0
+    ]
+   ]
+  },
+  "BrightStreet": {
+   "kind": "outdoor",
+   "ground": "pavers",
+   "backdrop": "houses",
+   "props": [
+    [
+     "house",
+     -9,
+     13,
+     0,
+     {
+      "color": "#f2c46a",
+      "w": 9
+     }
+    ],
+    [
+     "house",
+     6,
+     13,
+     0,
+     {
+      "color": "#8ac6e8",
+      "w": 9
+     }
+    ],
+    [
+     "fence",
+     -9,
+     7.6,
+     0,
+     {
+      "w": 8,
+      "color": "#f4f4f0"
+     }
+    ],
+    [
+     "fence",
+     6,
+     7.6,
+     0,
+     {
+      "w": 8,
+      "color": "#f4f4f0"
+     }
+    ],
+    [
+     "mailbox",
+     9.5,
+     3.2,
+     0,
+     {
+      "name": "mailbox",
+      "in_clear": true
+     }
+    ],
+    [
+     "tree",
+     -13,
+     3,
+     0
+    ],
+    [
+     "tree",
+     13,
+     -3,
+     0
+    ],
+    [
+     "bush",
+     -12,
+     -4,
+     0
+    ],
+    [
+     "bench",
+     -11,
+     0,
+     90
+    ],
+    [
+     "lawn",
+     -9,
+     10.2,
+     0
+    ],
+    [
+     "lawn",
+     6,
+     10.2,
+     0
+    ],
+    [
+     "sun",
+     4,
+     22,
+     0
+    ],
+    [
+     "rainbow",
+     -1,
+     18,
+     0
+    ],
+    [
+     "umbrella",
+     5.8,
+     0.6,
+     0,
+     {
+      "in_clear": true
+     }
+    ]
+   ]
+  },
+  "HomeKitchen": {
+   "base": "Kitchen",
+   "props": [
+    [
+     "breakfast",
+     0,
+     2.6,
+     0,
+     {
+      "name": "table",
+      "in_clear": true
+     }
+    ]
+   ]
+  },
+  "SunKitchen": {
+   "base": "Kitchen",
+   "props": [
+    [
+     "breakfast",
+     0,
+     2.6,
+     0,
+     {
+      "name": "table",
+      "in_clear": true
+     }
+    ],
+    [
+     "sunbeam",
+     0,
+     2.4,
+     0,
+     {
+      "name": "beam",
+      "in_clear": true
+     }
+    ]
+   ]
+  },
+  "MiaRoom": {
+   "base": "Bedroom"
+  },
+  "MiaHide": {
+   "base": "Bedroom",
+   "props": [
+    [
+     "blanket",
+     0.2,
+     0.4,
+     0,
+     {
+      "in_clear": true
+     }
+    ]
+   ]
+  },
+  "Living": {
+   "base": "LivingRoom"
+  }
+ },
+ "shots": [
+  {
+   "text": "In our town, every family gets its own weather.",
+   "set": "WeatherStreet",
+   "cam": "ews",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -6,
+      -0.6
+     ],
+     "walkTo": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "walk",
+     "face": "smile",
+     "yaw": 90
+    }
+   ],
+   "move": "reveal_push",
+   "t0": 0.0,
+   "t1": 2.15
+  },
+  {
+   "text": "It floats right above your roof.",
+   "set": "WeatherStreet",
+   "cam": "worm",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "point",
+     "face": "smile",
+     "yaw": 30,
+     "look": [
+      0.3,
+      0.6
+     ]
+    }
+   ],
+   "move": "drift",
+   "aimUp": true,
+   "t0": 2.15,
+   "t1": 3.7
+  },
+  {
+   "text": "Happy homes get sunshine.",
+   "set": "BrightStreet",
+   "cam": "ws",
+   "subject": "Parker",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Parker",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "wave",
+     "face": "grin",
+     "yaw": -30
+    }
+   ],
+   "move": "push",
+   "aimUp": true,
+   "t0": 3.7,
+   "t1": 4.9
+  },
+  {
+   "text": "Angry homes get storms.",
+   "set": "WeatherStreet",
+   "cam": "low",
+   "subject": "Grump",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Grump",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "angry",
+     "face": "angry",
+     "yaw": 0,
+     "fx": [
+      "storm@0.1"
+     ]
+    }
+   ],
+   "move": "creep",
+   "aimUp": true,
+   "cut": "hard",
+   "t0": 4.9,
+   "t1": 6.119
+  },
+  {
+   "text": "You can tell everything from the sidewalk.",
+   "set": "WeatherStreet",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "idle",
+     "face": "neutral",
+     "yaw": 40
+    },
+    {
+     "who": "Grump",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "cross_arms",
+     "face": "angry",
+     "yaw": -30,
+     "fx": [
+      "storm@-1"
+     ]
+    }
+   ],
+   "move": "drift",
+   "t0": 6.119,
+   "t1": 7.869
+  },
+  {
+   "text": "The Parkers always have blue skies.",
+   "set": "WeatherStreet",
+   "cam": "cu",
+   "subject": "Parker",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Parker",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "cheer",
+     "face": "laugh",
+     "yaw": 10
+    }
+   ],
+   "move": "push",
+   "t0": 7.869,
+   "t1": 9.554
+  },
+  {
+   "text": "Old Mrs. Lee gets a rainbow on Sundays.",
+   "set": "BrightStreet",
+   "cam": "ws",
+   "subject": "MrsLee",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "MrsLee",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "wave",
+     "face": "smile",
+     "yaw": 15
+    }
+   ],
+   "move": "creep",
+   "aimUp": true,
+   "t0": 9.554,
+   "t1": 11.705
+  },
+  {
+   "text": "Nobody hides anything here.",
+   "set": "WeatherStreet",
+   "cam": "top",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "shrug",
+     "face": "smug",
+     "yaw": 30
+    }
+   ],
+   "move": "drift",
+   "t0": 11.705,
+   "t1": 13.117
+  },
+  {
+   "text": "Kids check the sky before they knock.",
+   "set": "WeatherStreet",
+   "cam": "worm",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "think",
+     "face": "think",
+     "yaw": 10,
+     "look": [
+      0,
+      0.7
+     ]
+    }
+   ],
+   "move": "push",
+   "aimUp": true,
+   "t0": 13.117,
+   "t1": 14.867
+  },
+  {
+   "text": "Umbrellas are a family secret.",
+   "set": "BrightStreet",
+   "cam": "ms",
+   "subject": "Grump",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Grump",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "idle",
+     "face": "worried",
+     "yaw": -20,
+     "fx": [
+      "raincloud@0.2"
+     ]
+    }
+   ],
+   "move": "creep",
+   "t0": 14.867,
+   "t1": 16.498
+  },
+  {
+   "text": "Our house had perfect weather for years.",
+   "set": "HomeKitchen",
+   "cam": "ws",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 30
+    },
+    {
+     "who": "Mia",
+     "at": [
+      0.4,
+      -1.2
+     ],
+     "anim": "cheer",
+     "face": "laugh",
+     "yaw": 0
+    }
+   ],
+   "move": "drift",
+   "t0": 16.498,
+   "t1": 18.248
+  },
+  {
+   "text": "Dad made pancakes every Saturday.",
+   "set": "HomeKitchen",
+   "cam": "mcu",
+   "subject": "Dad",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Dad",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "talk",
+     "face": "grin",
+     "yaw": -30,
+     "talk": [
+      0,
+      99
+     ]
+    }
+   ],
+   "move": "push",
+   "t0": 18.248,
+   "t1": 19.864
+  },
+  {
+   "text": "Mom sang off-key in the kitchen.",
+   "set": "HomeKitchen",
+   "cam": "cu",
+   "subject": "Mom",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Mom",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "cheer",
+     "face": "laugh",
+     "yaw": 0,
+     "talk": [
+      0,
+      99
+     ]
+    }
+   ],
+   "move": "creep",
+   "t0": 19.864,
+   "t1": 21.414
+  },
+  {
+   "text": "Mia called it our sunshine house.",
+   "set": "SunKitchen",
+   "cam": "ms",
+   "subject": "Mia",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Mia",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "wave",
+     "face": "grin",
+     "yaw": 0,
+     "talk": [
+      0,
+      99
+     ]
+    }
+   ],
+   "move": "drift",
+   "t0": 21.414,
+   "t1": 22.964
+  },
+  {
+   "text": "Our grass was the greenest on the block.",
+   "set": "WeatherStreet",
+   "cam": "high",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "cheer",
+     "face": "grin",
+     "yaw": 10
+    }
+   ],
+   "move": "push",
+   "t0": 22.964,
+   "t1": 24.914
+  },
+  {
+   "text": "Even the mailman whistled past our house.",
+   "set": "WeatherStreet",
+   "cam": "ws",
+   "subject": "Parker",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Parker",
+     "at": [
+      -6,
+      -1
+     ],
+     "walkTo": [
+      -1,
+      -1
+     ],
+     "anim": "walk",
+     "face": "smile",
+     "yaw": 90
+    }
+   ],
+   "move": "creep",
+   "t0": 24.914,
+   "t1": 26.852
+  },
+  {
+   "text": "Then Dad lost his job.",
+   "set": "Living",
+   "cam": "cu",
+   "subject": "Dad",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Dad",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 0
+    }
+   ],
+   "move": "drift",
+   "cut": "hard",
+   "sfx": [
+    "heartbeat@0.1"
+   ],
+   "t0": 26.852,
+   "t1": 28.261
+  },
+  {
+   "text": "He didn't tell anyone.",
+   "set": "Living",
+   "cam": "high",
+   "subject": "Dad",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Dad",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "facepalm",
+     "face": "worried",
+     "yaw": 20
+    }
+   ],
+   "move": "push",
+   "t0": 28.261,
+   "t1": 29.461
+  },
+  {
+   "text": "But the sky did.",
+   "set": "WeatherStreet",
+   "cam": "worm",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    0.4,
+    0.4
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "shock",
+     "face": "shock",
+     "yaw": 30,
+     "look": [
+      0.3,
+      0.7
+     ]
+    }
+   ],
+   "move": "creep",
+   "aimUp": true,
+   "t0": 29.461,
+   "t1": 30.661
+  },
+  {
+   "text": "One gray cloud rolled over our roof.",
+   "set": "WeatherStreet",
+   "cam": "low",
+   "subject": "Dad",
+   "mood": "storm",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Dad",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 10,
+     "fx": [
+      "raincloud@0.2"
+     ]
+    }
+   ],
+   "move": "drift",
+   "aimUp": true,
+   "t0": 30.661,
+   "t1": 32.576
+  },
+  {
+   "text": "The neighbors started whispering.",
+   "set": "WeatherStreet",
+   "cam": "two",
+   "subject": "Parker",
+   "mood": "storm",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Parker",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "think",
+     "face": "worried",
+     "yaw": 40
+    },
+    {
+     "who": "MrsLee",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "shrug",
+     "face": "worried",
+     "yaw": -40
+    }
+   ],
+   "move": "push",
+   "t0": 32.576,
+   "t1": 34.04
+  },
+  {
+   "text": "Even the mailman walked around our house.",
+   "set": "WeatherStreet",
+   "cam": "ws",
+   "subject": "Parker",
+   "mood": "storm",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Parker",
+     "at": [
+      6,
+      -1
+     ],
+     "walkTo": [
+      1.5,
+      -1
+     ],
+     "anim": "walk",
+     "face": "worried",
+     "yaw": -90
+    }
+   ],
+   "move": "creep",
+   "t0": 34.04,
+   "t1": 36.023
+  },
+  {
+   "text": "Mom stopped singing.",
+   "set": "HomeKitchen",
+   "cam": "mcu",
+   "subject": "Mom",
+   "mood": "storm",
+   "moodx": [
+    0.6,
+    0.6
+   ],
+   "actors": [
+    {
+     "who": "Mom",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 0,
+     "fx": [
+      "raincloud@-1"
+     ]
+    }
+   ],
+   "move": "drift",
+   "t0": 36.023,
+   "t1": 37.224
+  },
+  {
+   "text": "Dad stopped making pancakes.",
+   "set": "HomeKitchen",
+   "cam": "mcu",
+   "subject": "Dad",
+   "mood": "storm",
+   "moodx": [
+    0.6,
+    0.6
+   ],
+   "actors": [
+    {
+     "who": "Dad",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "cross_arms",
+     "face": "sad",
+     "yaw": -30,
+     "fx": [
+      "raincloud@-1"
+     ]
+    }
+   ],
+   "move": "push",
+   "t0": 37.224,
+   "t1": 38.749
+  },
+  {
+   "text": "The cloud got darker every night.",
+   "set": "WeatherStreet",
+   "cam": "worm",
+   "subject": "Dad",
+   "mood": "storm",
+   "moodx": [
+    0.8,
+    0.8
+   ],
+   "actors": [
+    {
+     "who": "Dad",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "sad",
+     "face": "worried",
+     "yaw": 0,
+     "fx": [
+      "storm@-1"
+     ]
+    }
+   ],
+   "move": "creep",
+   "aimUp": true,
+   "t0": 38.749,
+   "t1": 40.524
+  },
+  {
+   "text": "Then the rain came inside.",
+   "set": "Living",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    0.9,
+    0.9
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "scared",
+     "face": "scared",
+     "yaw": 30
+    },
+    {
+     "who": "Mia",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "scared",
+     "face": "scared",
+     "yaw": -30,
+     "fx": [
+      "raincloud@0.1"
+     ]
+    }
+   ],
+   "move": "drift",
+   "t0": 40.524,
+   "t1": 41.882
+  },
+  {
+   "text": "Mia asked why our house was crying.",
+   "set": "MiaRoom",
+   "cam": "cu",
+   "subject": "Mia",
+   "mood": "storm",
+   "moodx": [
+    0.9,
+    0.9
+   ],
+   "actors": [
+    {
+     "who": "Mia",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 0,
+     "talk": [
+      0,
+      99
+     ]
+    }
+   ],
+   "move": "push",
+   "t0": 41.882,
+   "t1": 43.632
+  },
+  {
+   "text": "Nobody answered her.",
+   "set": "MiaRoom",
+   "cam": "high",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    0.9,
+    0.9
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "idle",
+     "face": "worried",
+     "yaw": 30
+    }
+   ],
+   "move": "creep",
+   "t0": 43.632,
+   "t1": 44.832
+  },
+  {
+   "text": "I stopped bringing friends home.",
+   "set": "WeatherStreet",
+   "cam": "ms",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    0.9,
+    0.9
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 0
+    }
+   ],
+   "move": "drift",
+   "t0": 44.832,
+   "t1": 46.344
+  },
+  {
+   "text": "They could see our sky from school.",
+   "set": "WeatherStreet",
+   "cam": "worm",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    0.9,
+    0.9
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "idle",
+     "face": "worried",
+     "yaw": 30,
+     "look": [
+      0.2,
+      0.7
+     ],
+     "fx": [
+      "storm@-1"
+     ]
+    }
+   ],
+   "move": "push",
+   "aimUp": true,
+   "unseen": [
+    "school"
+   ],
+   "t0": 46.344,
+   "t1": 48.094
+  },
+  {
+   "text": "One night, thunder woke the whole street.",
+   "set": "WeatherStreet",
+   "cam": "ews",
+   "subject": "Grump",
+   "mood": "storm",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Grump",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "shock",
+     "face": "shock",
+     "yaw": -20
+    }
+   ],
+   "move": "creep",
+   "flash": true,
+   "impact": 0.3,
+   "cut": "hard",
+   "t0": 48.094,
+   "t1": 49.844
+  },
+  {
+   "text": "Mom and Dad were shouting.",
+   "set": "Living",
+   "cam": "two",
+   "subject": "Mom",
+   "mood": "storm",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Mom",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "angry",
+     "face": "angry",
+     "yaw": 40,
+     "talk": [
+      0,
+      99
+     ]
+    },
+    {
+     "who": "Dad",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "angry",
+     "face": "angry",
+     "yaw": -40,
+     "talk": [
+      0,
+      99
+     ],
+     "fx": [
+      "bigstorm@-1"
+     ]
+    }
+   ],
+   "move": "drift",
+   "t0": 49.844,
+   "t1": 51.194
+  },
+  {
+   "text": "Lightning hit our mailbox.",
+   "set": "WeatherStreet",
+   "cam": "ins",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -5,
+      -1
+     ],
+     "anim": "scared",
+     "face": "scared",
+     "yaw": 60,
+     "fx": [
+      "bolt@0.3"
+     ]
+    }
+   ],
+   "move": "push",
+   "focus": "mailbox",
+   "flash": true,
+   "impact": 0.3,
+   "t0": 51.194,
+   "t1": 52.415
+  },
+  {
+   "text": "Mia hid under my blanket.",
+   "set": "MiaHide",
+   "cam": "top",
+   "subject": "Mia",
+   "mood": "storm",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Mia",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "scared",
+     "face": "scared",
+     "yaw": 0
+    }
+   ],
+   "move": "creep",
+   "t0": 52.415,
+   "t1": 53.765
+  },
+  {
+   "text": "I held her hand until she fell asleep.",
+   "set": "MiaRoom",
+   "cam": "two",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 40
+    },
+    {
+     "who": "Mia",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "idle",
+     "face": "blink",
+     "yaw": -40
+    }
+   ],
+   "move": "drift",
+   "t0": 53.765,
+   "t1": 55.749
+  },
+  {
+   "text": "Our cloud was the darkest on the street.",
+   "set": "WeatherStreet",
+   "cam": "low",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 0,
+     "look": [
+      0,
+      0.8
+     ],
+     "fx": [
+      "bigstorm@-1"
+     ]
+    }
+   ],
+   "move": "push",
+   "aimUp": true,
+   "t0": 55.749,
+   "t1": 57.699
+  },
+  {
+   "text": "I thought it would never leave.",
+   "set": "MiaRoom",
+   "cam": "cu",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "sad",
+     "face": "sad",
+     "yaw": 0
+    }
+   ],
+   "move": "creep",
+   "t0": 57.699,
+   "t1": 59.249
+  },
+  {
+   "text": "The next morning, I made pancakes.",
+   "set": "HomeKitchen",
+   "cam": "ms",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    0.7,
+    0.7
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "eat",
+     "face": "think",
+     "yaw": 0
+    }
+   ],
+   "move": "drift",
+   "cut": "hard",
+   "t0": 59.249,
+   "t1": 60.977
+  },
+  {
+   "text": "They were burnt.",
+   "set": "HomeKitchen",
+   "cam": "ins",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    0.7,
+    0.7
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "facepalm",
+     "face": "worried",
+     "yaw": 0,
+     "fx": [
+      "smoke@0.1"
+     ]
+    }
+   ],
+   "move": "push",
+   "focus": "table",
+   "t0": 60.977,
+   "t1": 62.177
+  },
+  {
+   "text": "Mia ate them anyway.",
+   "set": "HomeKitchen",
+   "cam": "cu",
+   "subject": "Mia",
+   "mood": "storm",
+   "moodx": [
+    0.7,
+    0.7
+   ],
+   "actors": [
+    {
+     "who": "Mia",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "eat",
+     "face": "grin",
+     "yaw": 0
+    }
+   ],
+   "move": "creep",
+   "t0": 62.177,
+   "t1": 63.377
+  },
+  {
+   "text": "Dad came downstairs and saw us.",
+   "set": "HomeKitchen",
+   "cam": "ws",
+   "subject": "Dad",
+   "mood": "storm",
+   "moodx": [
+    0.7,
+    0.7
+   ],
+   "actors": [
+    {
+     "who": "Dad",
+     "at": [
+      6,
+      0
+     ],
+     "walkTo": [
+      3.4,
+      -0.2
+     ],
+     "anim": "walk",
+     "face": "sad",
+     "yaw": -90,
+     "fx": [
+      "raincloud@-1"
+     ]
+    }
+   ],
+   "move": "drift",
+   "t0": 63.377,
+   "t1": 65.199
+  },
+  {
+   "text": "He sat down and ate one too.",
+   "set": "HomeKitchen",
+   "cam": "two",
+   "subject": "Dad",
+   "mood": "storm",
+   "moodx": [
+    0.6,
+    0.6
+   ],
+   "actors": [
+    {
+     "who": "Dad",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "eat",
+     "face": "smile",
+     "yaw": -20
+    },
+    {
+     "who": "Me",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 30
+    }
+   ],
+   "move": "push",
+   "t0": 65.199,
+   "t1": 67.067
+  },
+  {
+   "text": "Then Mom laughed for the first time in weeks.",
+   "set": "HomeKitchen",
+   "cam": "mcu",
+   "subject": "Mom",
+   "mood": "storm",
+   "moodx": [
+    0.5,
+    0.5
+   ],
+   "actors": [
+    {
+     "who": "Mom",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "cheer",
+     "face": "laugh",
+     "yaw": 0,
+     "talk": [
+      0,
+      99
+     ]
+    }
+   ],
+   "move": "creep",
+   "t0": 67.067,
+   "t1": 69.217
+  },
+  {
+   "text": "Outside, something changed.",
+   "set": "WeatherStreet",
+   "cam": "worm",
+   "subject": "Parker",
+   "mood": "storm",
+   "moodx": [
+    0.4,
+    0.4
+   ],
+   "actors": [
+    {
+     "who": "Parker",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "point",
+     "face": "shock",
+     "yaw": 10,
+     "look": [
+      0,
+      0.8
+     ]
+    }
+   ],
+   "move": "drift",
+   "aimUp": true,
+   "t0": 69.217,
+   "t1": 70.559
+  },
+  {
+   "text": "A small hole opened in our cloud.",
+   "set": "WeatherStreet",
+   "cam": "low",
+   "subject": "Me",
+   "mood": "storm",
+   "moodx": [
+    0.3,
+    0.3
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "shock",
+     "face": "shock",
+     "yaw": 0,
+     "look": [
+      0,
+      0.8
+     ],
+     "fx": [
+      "raincloud@-1"
+     ]
+    }
+   ],
+   "move": "push",
+   "aimUp": true,
+   "t0": 70.559,
+   "t1": 72.309
+  },
+  {
+   "text": "Just big enough for one sunbeam.",
+   "set": "SunKitchen",
+   "cam": "ins",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "shock",
+     "face": "shock",
+     "yaw": 30
+    }
+   ],
+   "move": "creep",
+   "focus": "beam",
+   "t0": 72.309,
+   "t1": 73.859
+  },
+  {
+   "text": "It landed right on Mia's plate.",
+   "set": "SunKitchen",
+   "cam": "cu",
+   "subject": "Mia",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Mia",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "cheer",
+     "face": "laugh",
+     "yaw": 0
+    }
+   ],
+   "move": "drift",
+   "t0": 73.859,
+   "t1": 75.409
+  },
+  {
+   "text": "She called it our sunshine pancake.",
+   "set": "SunKitchen",
+   "cam": "ms",
+   "subject": "Mia",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Mia",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "talk",
+     "face": "grin",
+     "yaw": 0,
+     "talk": [
+      0,
+      99
+     ]
+    }
+   ],
+   "move": "push",
+   "t0": 75.409,
+   "t1": 77.027
+  },
+  {
+   "text": "The storm still comes sometimes.",
+   "set": "WeatherStreet",
+   "cam": "ws",
+   "subject": "Dad",
+   "mood": "storm",
+   "moodx": [
+    0.3,
+    0.3
+   ],
+   "actors": [
+    {
+     "who": "Dad",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "idle",
+     "face": "neutral",
+     "yaw": 10,
+     "fx": [
+      "drizzle@-1"
+     ]
+    }
+   ],
+   "move": "creep",
+   "t0": 77.027,
+   "t1": 78.563
+  },
+  {
+   "text": "But now we know how to stop it.",
+   "set": "SunKitchen",
+   "cam": "two",
+   "subject": "Dad",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Dad",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": -30
+    },
+    {
+     "who": "Mom",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 30
+    }
+   ],
+   "move": "drift",
+   "t0": 78.563,
+   "t1": 80.513
+  },
+  {
+   "text": "Now Mia saves one pancake for Dad every Saturday.",
+   "set": "SunKitchen",
+   "cam": "two",
+   "subject": "Mia",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Mia",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "point",
+     "face": "smile",
+     "yaw": 30
+    },
+    {
+     "who": "Dad",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": -30
+    }
+   ],
+   "move": "push",
+   "t0": 80.513,
+   "t1": 83.142
+  },
+  {
+   "text": "Every family gets its own weather.",
+   "set": "WeatherStreet",
+   "cam": "ews",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      -3.2,
+      -0.4
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 20
+    },
+    {
+     "who": "Mia",
+     "at": [
+      3.4,
+      -0.2
+     ],
+     "anim": "wave",
+     "face": "grin",
+     "yaw": -20
+    }
+   ],
+   "move": "reveal_push",
+   "t0": 83.142,
+   "t1": 84.692
+  },
+  {
+   "text": "We make ours.",
+   "set": "WeatherStreet",
+   "cam": "ecu",
+   "subject": "Me",
+   "mood": "sunny",
+   "moodx": [
+    1.0,
+    1.0
+   ],
+   "actors": [
+    {
+     "who": "Me",
+     "at": [
+      0.2,
+      0.4
+     ],
+     "anim": "idle",
+     "face": "smile",
+     "yaw": 10
+    }
+   ],
+   "move": "drift",
+   "cut": "hard",
+   "t0": 84.692,
+   "t1": 85.892
+  }
+ ]
+}
